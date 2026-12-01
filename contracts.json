@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-11-30T13:54:41Z",
+  "pulled": "2026-12-01T21:25:09Z",
   "results": [
     {
       "Award ID": "DEAC0705ID14517",
@@ -10,16 +10,6 @@
       "Action Date": "2026-11-27",
       "generated_internal_id": "CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-",
       "internal_id": 295476322
-    },
-    {
-      "Award ID": "70ZS0727FPCNI0002",
-      "Recipient Name": "WHITING-TURNER CONTRACTING COMPANY, THE",
-      "Transaction Amount": 155000000.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "USCGA STEM BUILDING DESIGN BUILD",
-      "Action Date": "2026-11-16",
-      "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0002_7008_70Z04723DPCNI0006_7008",
-      "internal_id": 364019382
     },
     {
       "Award ID": "140D0423F0882",
@@ -90,16 +80,6 @@
       "Action Date": "2026-11-25",
       "generated_internal_id": "CONT_AWD_DEAC0908SR22470_8900_-NONE-_-NONE-",
       "internal_id": 295476437
-    },
-    {
-      "Award ID": "36C10B24F0237",
-      "Recipient Name": "DELOITTE CONSULTING LLP",
-      "Transaction Amount": 74779110.54,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Transaction Description": "THIS REQUIREMENT SHALL PROVIDE SUPPORT WHICH SHALL INCLUDE: CAPABILITY DELIVERY LIFECYCLE MANAGEMENT, ENHANCEMENT/DEVELOPMENT DELIVERY, CONFIGURATION, ADDITIONAL ENHANCEMENT/DEVELOPMENT DELIVERY, PTEMS ENHANCEMENTS AND DEVELOPMENT",
-      "Action Date": "2026-11-16",
-      "generated_internal_id": "CONT_AWD_36C10B24F0237_3600_47QTCK18D0029_4732",
-      "internal_id": 279970499
     },
     {
       "Award ID": "75FCMC26F0129",
@@ -292,6 +272,16 @@
       "internal_id": 295477233
     },
     {
+      "Award ID": "HHSM500T0002",
+      "Recipient Name": "QLARANT INTEGRITY SOLUTIONS LLC",
+      "Transaction Amount": 38474215.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "UPIC SWJ",
+      "Action Date": "2026-11-29",
+      "generated_internal_id": "CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
+      "internal_id": 306880879
+    },
+    {
       "Award ID": "75FCMC24F0116",
       "Recipient Name": "SPARKSOFT CORPORATION",
       "Transaction Amount": 34961086.0,
@@ -300,6 +290,16 @@
       "Action Date": "2026-11-25",
       "generated_internal_id": "CONT_AWD_75FCMC24F0116_7530_47QTCB21D0247_4732",
       "internal_id": 291529342
+    },
+    {
+      "Award ID": "2031JG27F56097",
+      "Recipient Name": "STONEX FINANCIAL LTD",
+      "Transaction Amount": 34457385.24,
+      "Awarding Agency": "Department of the Treasury",
+      "Transaction Description": "SILVER RAW MATERIAL MINT MAC SILVER BULLION",
+      "Action Date": "2026-11-18",
+      "generated_internal_id": "CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044",
+      "internal_id": 364118224
     }
   ]
 }
