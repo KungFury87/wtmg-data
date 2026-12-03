@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-01T21:25:09Z",
+  "pulled": "2026-12-03T02:34:07Z",
   "results": [
     {
       "Award ID": "DEAC0705ID14517",
@@ -12,6 +12,26 @@
       "internal_id": 295476322
     },
     {
+      "Award ID": "70B01C27F00000003",
+      "Recipient Name": "HENSEL PHELPS CONSTRUCTION CO",
+      "Transaction Amount": 185861990.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "DESIGN-BUILD A BORDER PATROL STATION (BPS) LOCATED THREE POINTS, AZ.",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_70B01C27F00000003_7014_70B01C26D00000024_7014",
+      "internal_id": 367984446
+    },
+    {
+      "Award ID": "70B01C27F00000033",
+      "Recipient Name": "WALSH FEDERAL LLC",
+      "Transaction Amount": 158773670.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "DESIGN-BUILD A BORDER PATROL STATION (BPS) LOCATED CASA GRANDE, AZ",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_70B01C27F00000033_7014_70B01C26D00000027_7014",
+      "internal_id": 367984448
+    },
+    {
       "Award ID": "140D0423F0882",
       "Recipient Name": "GUIDEHOUSE INC.",
       "Transaction Amount": 150670733.0,
@@ -20,6 +40,26 @@
       "Action Date": "2026-11-20",
       "generated_internal_id": "CONT_AWD_140D0423F0882_1406_HHSN316201200040W_7529",
       "internal_id": 277754428
+    },
+    {
+      "Award ID": "DEAC0500OR22725",
+      "Recipient Name": "UT-BATTELLE LLC",
+      "Transaction Amount": 142626441.22,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+      "internal_id": 295476106
+    },
+    {
+      "Award ID": "70B01C27F00000004",
+      "Recipient Name": "BL HARBERT INTERNATIONAL LLC",
+      "Transaction Amount": 112667733.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "DESIGN-BUILD A BORDER PATROL STATION (BPS) LOCATED SONOITA, AZ.",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014",
+      "internal_id": 367984447
     },
     {
       "Award ID": "70B01C27F00000007",
@@ -82,6 +122,16 @@
       "internal_id": 295476437
     },
     {
+      "Award ID": "75FCMC26C0019",
+      "Recipient Name": "NOVITAS SOLUTIONS, INC.",
+      "Transaction Amount": 73036938.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "SERVICES FOR THE JURISDICTION H (PART A AND B) MEDICARE ADMINISTRATIVE CONTRACTOR (MAC). THE CONTRACTOR WILL PROVIDE SPECIFIED HEALTH INSURANCE BENEFIT ADMINISTRATION SERVICES, INCLUDING MEDICARE CLAIMS PROCESSING AND PAYMENT SERVICES, IN SUPPORT OF",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_75FCMC26C0019_7530_-NONE-_-NONE-",
+      "internal_id": 359713697
+    },
+    {
       "Award ID": "75FCMC26F0129",
       "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
       "Transaction Amount": 69549107.0,
@@ -112,24 +162,14 @@
       "internal_id": 279027342
     },
     {
-      "Award ID": "75FCMC20C0026",
-      "Recipient Name": "WELLPOINT FEDERAL SOLUTIONS, INC.",
-      "Transaction Amount": 62514487.0,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Transaction Description": "A/B MAC J6",
-      "Action Date": "2026-11-18",
-      "generated_internal_id": "CONT_AWD_75FCMC20C0026_7530_-NONE-_-NONE-",
-      "internal_id": 291528172
-    },
-    {
-      "Award ID": "693KA821F00222",
-      "Recipient Name": "HARRIS CORPORATION",
-      "Transaction Amount": 56337615.06,
-      "Awarding Agency": "Department of Transportation",
-      "Transaction Description": "THE PURPOSE OF THIS DELIVERY ORDER AWARD IS TO ADD FUNDING FOR FTI TELECOMMUNICATIONS SERVICES.",
-      "Action Date": "2026-11-17",
-      "generated_internal_id": "CONT_AWD_693KA821F00222_6920_DTFA0102D03006_6920",
-      "internal_id": 291057065
+      "Award ID": "DEAC0500OR22725",
+      "Recipient Name": "UT-BATTELLE LLC",
+      "Transaction Amount": 59660678.46,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+      "internal_id": 295476106
     },
     {
       "Award ID": "70B01C27F00000008",
@@ -192,24 +232,14 @@
       "internal_id": 364174843
     },
     {
-      "Award ID": "47QACA27F0016",
-      "Recipient Name": "MINBURN TECHNOLOGY GROUP, LLC",
-      "Transaction Amount": 46166400.0,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "47QFSA25F0005  ARMY X3 SUBSCRIPTION LICENSES FOR DOD365SEC",
-      "Action Date": "2026-11-18",
-      "generated_internal_id": "CONT_AWD_47QACA27F0016_4732_47QTCA21A0003_4732",
-      "internal_id": 364169876
-    },
-    {
-      "Award ID": "7200AA23C00012",
-      "Recipient Name": "ABT GLOBAL LLC",
-      "Transaction Amount": 43913564.35,
-      "Awarding Agency": "Department of State",
-      "Transaction Description": "MODIFICATION TO ADMINISTRATIVELY MOVE FUNDING FROM USAID TO STATE SYSTEMS FOR CONTINUED SUPPORT OF SERVICING AND MANAGEMENT OF USAID AWARD (19AQMM27C0023)",
-      "Action Date": "2026-11-18",
-      "generated_internal_id": "CONT_AWD_7200AA23C00012_7200_-NONE-_-NONE-",
-      "internal_id": 291386654
+      "Award ID": "36E77620F0003",
+      "Recipient Name": "AMERESCO INC",
+      "Transaction Amount": 44044318.31,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "EO14042 - VETERANS INTEGRATED SERVICE NETWORK (VISN) 7 ENERGY SAVINGS PERFORMANCE CONTRACT (ESPC)",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
+      "internal_id": 280471247
     },
     {
       "Award ID": "36C10B24F0305",
@@ -252,54 +282,24 @@
       "internal_id": 279970769
     },
     {
-      "Award ID": "DENA0002839",
-      "Recipient Name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
-      "Transaction Amount": 39535457.03,
+      "Award ID": "36E77620F0003",
+      "Recipient Name": "AMERESCO INC",
+      "Transaction Amount": 40670137.79,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "EO14042 - VETERANS INTEGRATED SERVICE NETWORK (VISN) 7 ENERGY SAVINGS PERFORMANCE CONTRACT (ESPC)",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
+      "internal_id": 280471247
+    },
+    {
+      "Award ID": "89233218CNA000001",
+      "Recipient Name": "TRIAD NATIONAL SECURITY, LLC",
+      "Transaction Amount": 40318185.84,
       "Awarding Agency": "Department of Energy",
-      "Transaction Description": "HONEYWELL - MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS - CONTRACT NO. DE-NA0002839",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DENA0002839_8900_-NONE-_-NONE-",
-      "internal_id": 295526997
-    },
-    {
-      "Award ID": "DEAC5207NA27344",
-      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-      "Transaction Amount": 38609238.4,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 295477233
-    },
-    {
-      "Award ID": "HHSM500T0002",
-      "Recipient Name": "QLARANT INTEGRITY SOLUTIONS LLC",
-      "Transaction Amount": 38474215.0,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Transaction Description": "UPIC SWJ",
-      "Action Date": "2026-11-29",
-      "generated_internal_id": "CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
-      "internal_id": 306880879
-    },
-    {
-      "Award ID": "75FCMC24F0116",
-      "Recipient Name": "SPARKSOFT CORPORATION",
-      "Transaction Amount": 34961086.0,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Transaction Description": "EXERCISE AND FUND OPTION PERIOD 3 FOR ADVANCE PROVIDER SCREENING (APS)",
-      "Action Date": "2026-11-25",
-      "generated_internal_id": "CONT_AWD_75FCMC24F0116_7530_47QTCB21D0247_4732",
-      "internal_id": 291529342
-    },
-    {
-      "Award ID": "2031JG27F56097",
-      "Recipient Name": "STONEX FINANCIAL LTD",
-      "Transaction Amount": 34457385.24,
-      "Awarding Agency": "Department of the Treasury",
-      "Transaction Description": "SILVER RAW MATERIAL MINT MAC SILVER BULLION",
-      "Action Date": "2026-11-18",
-      "generated_internal_id": "CONT_AWD_2031JG27F56097_2044_2031JG21D00023_2044",
-      "internal_id": 364118224
+      "Transaction Description": "LOS ALAMOS NATIONAL LABORATORY MANAGEMENT AND OPERATING CONTRACT",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_89233218CNA000001_8900_-NONE-_-NONE-",
+      "internal_id": 292027610
     }
   ]
 }
