@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-04T04:29:35Z",
+  "pulled": "2026-12-05T12:10:24Z",
   "results": [
     {
       "Award ID": "70CDCR26C00000016",
@@ -52,16 +52,6 @@
       "internal_id": 367984448
     },
     {
-      "Award ID": "140D0423F0882",
-      "Recipient Name": "GUIDEHOUSE INC.",
-      "Transaction Amount": 150670733.0,
-      "Awarding Agency": "Department of the Interior",
-      "Transaction Description": "GRANTS PROGRAM SOLUTIONS AND IT SUPPORT SERVICES",
-      "Action Date": "2026-11-20",
-      "generated_internal_id": "CONT_AWD_140D0423F0882_1406_HHSN316201200040W_7529",
-      "internal_id": 277754428
-    },
-    {
       "Award ID": "DEAC0500OR22725",
       "Recipient Name": "UT-BATTELLE LLC",
       "Transaction Amount": 142626441.22,
@@ -70,6 +60,16 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
       "internal_id": 295476106
+    },
+    {
+      "Award ID": "693KA826F00088",
+      "Recipient Name": "ROHDE & SCHWARZ USA, INC.",
+      "Transaction Amount": 136011847.45,
+      "Awarding Agency": "Department of Transportation",
+      "Transaction Description": "VCS HARDWARE ORDER ADJUSTMENTS/REVISION RVCS0017.12 AND NEW ORDERS RVCS00040.0, RVCS00041.0, RVCS00042.0, AND RVCS00043.0.",
+      "Action Date": "2026-12-02",
+      "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
+      "internal_id": 356679759
     },
     {
       "Award ID": "70B01C27F00000004",
@@ -142,16 +142,6 @@
       "internal_id": 359713697
     },
     {
-      "Award ID": "2032H523F00058",
-      "Recipient Name": "FCN, INC.",
-      "Transaction Amount": 67258757.0,
-      "Awarding Agency": "Department of the Treasury",
-      "Transaction Description": "BROADCOM SOFTWARE LICENSE AND MAINTENANCE; EXERCISE OPTION YEAR.",
-      "Action Date": "2026-11-20",
-      "generated_internal_id": "CONT_AWD_2032H523F00058_2050_47QTCA19D00CB_4732",
-      "internal_id": 279027342
-    },
-    {
       "Award ID": "DEAC0500OR22725",
       "Recipient Name": "UT-BATTELLE LLC",
       "Transaction Amount": 59660678.46,
@@ -160,6 +150,16 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
       "internal_id": 295476106
+    },
+    {
+      "Award ID": "HUDCPHI01077PHIT0001",
+      "Recipient Name": "HONEYWELL INC",
+      "Transaction Amount": 54710045.61,
+      "Awarding Agency": "Department of Housing and Urban Development",
+      "Transaction Description": "ENERGY SAVINGS PERFORMANCE CONTRACT",
+      "Action Date": "2026-12-01",
+      "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
+      "internal_id": 307944043
     },
     {
       "Award ID": "70B02C26F00000258",
@@ -182,16 +182,6 @@
       "internal_id": 357468540
     },
     {
-      "Award ID": "70CDCR26FR0000123",
-      "Recipient Name": "CORECIVIC, INC.",
-      "Transaction Amount": 49801900.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "THIS MODIFICATION PROVIDES ADDITIONAL FUNDING FOR HOUSING, TRANSPORTATION, AND MEDICAL CARE FOR ICE DETAINEES AT THE MIDWEST DETENTION CENTER IN LEAVENWORTH, KANSAS.",
-      "Action Date": "2026-11-20",
-      "generated_internal_id": "CONT_AWD_70CDCR26FR0000123_7012_70CDCR25D00000008_7012",
-      "internal_id": 361906651
-    },
-    {
       "Award ID": "140RR027C0003",
       "Recipient Name": "NW CONSTRUCTION, INC",
       "Transaction Amount": 49123167.0,
@@ -210,6 +200,16 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
       "internal_id": 280471247
+    },
+    {
+      "Award ID": "47QFCA24F0002",
+      "Recipient Name": "PERATON INC.",
+      "Transaction Amount": 43564356.0,
+      "Awarding Agency": "General Services Administration",
+      "Transaction Description": "THE PURPOSES OF THIS MODIFICATION ARE TO UPDATE TASK ORDER SECTION B.6.1 AND TO INCREMENTALLY FUND OPTION PERIOD 3 (OP3).",
+      "Action Date": "2026-11-23",
+      "generated_internal_id": "CONT_AWD_47QFCA24F0002_4732_47QTCK18D0011_4732",
+      "internal_id": 281082403
     },
     {
       "Award ID": "36C10B24F0305",
