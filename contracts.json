@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-06T12:07:44Z",
+  "pulled": "2026-12-07T13:43:55Z",
   "results": [
     {
       "Award ID": "70CDCR26C00000016",
@@ -9,7 +9,7 @@
       "Transaction Description": "THE PURPOSE OF THIS MODIFICATION IS TO DEFINITIZE A LETTER CONTRACT. THIS CONTRACT PROVIDES DETENTION, TRANSPORTATION AND MEDICAL SERVICES AT THE CAMP EAST MONTANA TEMPORARY DETENTION CENTER IN EL PASO, TX.",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_70CDCR26C00000016_7012_-NONE-_-NONE-",
-      "internal_id": 355995518
+      "internal_id": 124701889
     },
     {
       "Award ID": "DEAC0705ID14517",
@@ -19,7 +19,7 @@
       "Transaction Description": "THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE FUNDING FOR THE MAINTENANCE AND OPERATIONS OF THE IDAHO NATIONAL LABORATORY. ALL OTHER TERMS AND CONDITIONS REMAIN IN EFFECT AND UNCHANGED.",
       "Action Date": "2026-11-27",
       "generated_internal_id": "CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-",
-      "internal_id": 295476322
+      "internal_id": 129023207
     },
     {
       "Award ID": "70B01C27F00000003",
@@ -29,7 +29,7 @@
       "Transaction Description": "DESIGN-BUILD A BORDER PATROL STATION (BPS) LOCATED THREE POINTS, AZ.",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_70B01C27F00000003_7014_70B01C26D00000024_7014",
-      "internal_id": 367984446
+      "internal_id": 124683668
     },
     {
       "Award ID": "80MSFC20C0052",
@@ -39,7 +39,7 @@
       "Transaction Description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
       "Action Date": "2026-12-01",
       "generated_internal_id": "CONT_AWD_80MSFC20C0052_8000_-NONE-_-NONE-",
-      "internal_id": 291816095
+      "internal_id": 125354320
     },
     {
       "Award ID": "70B01C27F00000033",
@@ -49,7 +49,7 @@
       "Transaction Description": "DESIGN-BUILD A BORDER PATROL STATION (BPS) LOCATED CASA GRANDE, AZ",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_70B01C27F00000033_7014_70B01C26D00000027_7014",
-      "internal_id": 367984448
+      "internal_id": 124683677
     },
     {
       "Award ID": "DEAC0500OR22725",
@@ -59,7 +59,7 @@
       "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
-      "internal_id": 295476106
+      "internal_id": 129022991
     },
     {
       "Award ID": "693KA826F00088",
@@ -69,7 +69,7 @@
       "Transaction Description": "VCS HARDWARE ORDER ADJUSTMENTS/REVISION RVCS0017.12 AND NEW ORDERS RVCS00040.0, RVCS00041.0, RVCS00042.0, AND RVCS00043.0.",
       "Action Date": "2026-12-02",
       "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
-      "internal_id": 356679759
+      "internal_id": 124561959
     },
     {
       "Award ID": "70B01C27F00000004",
@@ -79,7 +79,7 @@
       "Transaction Description": "DESIGN-BUILD A BORDER PATROL STATION (BPS) LOCATED SONOITA, AZ.",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014",
-      "internal_id": 367984447
+      "internal_id": 124683669
     },
     {
       "Award ID": "89303924FEM400054",
@@ -89,7 +89,7 @@
       "Transaction Description": "HANFORD CENTRAL PLATEAU CLEANUP CONTRACT - TASK ORDER 7 - END STATES & BASE OPS. THE PURPOSE OF THIS MODIFICATION IS TO ADD $101,808,889.24 IN INCREMENTAL FUNDING (REQ 27EM000159) FOR UNINTERRUPTED SUPPORT FOR CENTRAL PLATEAU THROUGH FEBRUARY",
       "Action Date": "2026-11-23",
       "generated_internal_id": "CONT_AWD_89303924FEM400054_8900_89303320DEM000030_8900",
-      "internal_id": 292037750
+      "internal_id": 125581452
     },
     {
       "Award ID": "75FCMC26C0015",
@@ -99,7 +99,17 @@
       "Transaction Description": "THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) SEEKS TO REPLATFORM ITS MEDICARE FEE-FOR-SERVICE (FFS) CLAIMS ADJUDICATION ENVIRONMENT BY REPLACING FOUR LEGACY COBOL-BASED SYSTEMS -- THE MULTI-CARRIER SYSTEM (MCS), FISCAL INTERMEDIARY SHARED SYSTE",
       "Action Date": "2026-11-24",
       "generated_internal_id": "CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-",
-      "internal_id": 358871635
+      "internal_id": 125058918
+    },
+    {
+      "Award ID": "47PB5227C0001",
+      "Recipient Name": "CHRISTMAN COMPANY, THE",
+      "Transaction Amount": 89806545.0,
+      "Awarding Agency": "General Services Administration",
+      "Transaction Description": "CONSTRUCTION SERVICES FOR THE ARMED FORCES RETIREMENT HOME SHERIDAN HALL BUILDING RENOVATION LOCATED AT 3700 NORTH CAPITOL STREET NW, WASHINGTON, DISTRICT OF COLUMBIA 20011-8400",
+      "Action Date": "2026-12-03",
+      "generated_internal_id": "CONT_AWD_47PB5227C0001_4740_-NONE-_-NONE-",
+      "internal_id": 189552460
     },
     {
       "Award ID": "36C10X27K0129",
@@ -109,7 +119,7 @@
       "Transaction Description": "EXPRESS REPORT: MEDICAL SURGICAL PRIME VENDOR EXPENDITURES FOR THE MONTH OF OCT 2026",
       "Action Date": "2026-11-24",
       "generated_internal_id": "CONT_AWD_36C10X27K0129_3600_36C10X23D0032_3600",
-      "internal_id": 367366227
+      "internal_id": 112101312
     },
     {
       "Award ID": "DENA0003525",
@@ -119,7 +129,7 @@
       "Transaction Description": "MANAGEMENT AND OPERATION OF SANDIA NATIONAL LABORATORIES.",
       "Action Date": "2026-11-27",
       "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
-      "internal_id": 295527116
+      "internal_id": 129074001
     },
     {
       "Award ID": "DEAC0908SR22470",
@@ -129,7 +139,7 @@
       "Transaction Description": "SAVANNAH RIVER SITE MANAGEMENT & OPERATING (M&O) CONTRACT",
       "Action Date": "2026-11-25",
       "generated_internal_id": "CONT_AWD_DEAC0908SR22470_8900_-NONE-_-NONE-",
-      "internal_id": 295476437
+      "internal_id": 129023322
     },
     {
       "Award ID": "75FCMC26C0019",
@@ -139,7 +149,17 @@
       "Transaction Description": "SERVICES FOR THE JURISDICTION H (PART A AND B) MEDICARE ADMINISTRATIVE CONTRACTOR (MAC). THE CONTRACTOR WILL PROVIDE SPECIFIED HEALTH INSURANCE BENEFIT ADMINISTRATION SERVICES, INCLUDING MEDICARE CLAIMS PROCESSING AND PAYMENT SERVICES, IN SUPPORT OF",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_75FCMC26C0019_7530_-NONE-_-NONE-",
-      "internal_id": 359713697
+      "internal_id": 125058919
+    },
+    {
+      "Award ID": "80GSFC24CA001",
+      "Recipient Name": "LOCKHEED MARTIN CORP",
+      "Transaction Amount": 68368156.0,
+      "Awarding Agency": "National Aeronautics and Space Administration",
+      "Transaction Description": "DESIGN BUILD AND DELIVER 3 GEOXO SPACECRAFT",
+      "Action Date": "2026-12-03",
+      "generated_internal_id": "CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-",
+      "internal_id": 125345258
     },
     {
       "Award ID": "DEAC0500OR22725",
@@ -149,7 +169,7 @@
       "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
-      "internal_id": 295476106
+      "internal_id": 129022991
     },
     {
       "Award ID": "HUDCPHI01077PHIT0001",
@@ -159,7 +179,7 @@
       "Transaction Description": "ENERGY SAVINGS PERFORMANCE CONTRACT",
       "Action Date": "2026-12-01",
       "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
-      "internal_id": 307944043
+      "internal_id": 141547560
     },
     {
       "Award ID": "70B02C26F00000258",
@@ -169,7 +189,7 @@
       "Transaction Description": "P00004 PHASE 2 FUNDING MOD",
       "Action Date": "2026-11-25",
       "generated_internal_id": "CONT_AWD_70B02C26F00000258_7014_70B02C23D00000024_7014",
-      "internal_id": 358871293
+      "internal_id": 124685213
     },
     {
       "Award ID": "80NM0026F7025",
@@ -179,7 +199,7 @@
       "Transaction Description": "JPL MOONFALL LUNAR DRONES (54-232663)",
       "Action Date": "2026-11-24",
       "generated_internal_id": "CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
-      "internal_id": 357468540
+      "internal_id": 125356708
     },
     {
       "Award ID": "140RR027C0003",
@@ -189,7 +209,7 @@
       "Transaction Description": "DK HEART BUTTE DAM SAFETY MODIFICATION",
       "Action Date": "2026-11-23",
       "generated_internal_id": "CONT_AWD_140RR027C0003_1406_-NONE-_-NONE-",
-      "internal_id": 367352617
+      "internal_id": 109932223
     },
     {
       "Award ID": "36E77620F0003",
@@ -199,7 +219,7 @@
       "Transaction Description": "EO14042 - VETERANS INTEGRATED SERVICE NETWORK (VISN) 7 ENERGY SAVINGS PERFORMANCE CONTRACT (ESPC)",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
-      "internal_id": 280471247
+      "internal_id": 112628571
     },
     {
       "Award ID": "47QFCA24F0002",
@@ -209,7 +229,7 @@
       "Transaction Description": "THE PURPOSES OF THIS MODIFICATION ARE TO UPDATE TASK ORDER SECTION B.6.1 AND TO INCREMENTALLY FUND OPTION PERIOD 3 (OP3).",
       "Action Date": "2026-11-23",
       "generated_internal_id": "CONT_AWD_47QFCA24F0002_4732_47QTCK18D0011_4732",
-      "internal_id": 281082403
+      "internal_id": 113249421
     },
     {
       "Award ID": "36C10B24F0305",
@@ -219,7 +239,7 @@
       "Transaction Description": "P00010 - RE-ESTABLISHING CLIN 0005 T&M CEILING AND REALIGNING TO CLIN 2005, REALIGNING CLIN 3005 T&M CEILING AND REALIGNING TO CLIN 2005, EXERCISING OPTION PERIOD 2, AND EXTENDING THE POP ON CLIN 1005",
       "Action Date": "2026-11-24",
       "generated_internal_id": "CONT_AWD_36C10B24F0305_3600_47QTCA22D009N_4732",
-      "internal_id": 279970560
+      "internal_id": 112087472
     },
     {
       "Award ID": "DEAC5207NA27344",
@@ -229,7 +249,7 @@
       "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
       "Action Date": "2026-11-27",
       "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 295477233
+      "internal_id": 129024118
     },
     {
       "Award ID": "36C10B25C0022",
@@ -239,7 +259,7 @@
       "Transaction Description": "MODIFICATION TO EXERCISE OPTION",
       "Action Date": "2026-11-24",
       "generated_internal_id": "CONT_AWD_36C10B25C0022_3600_-NONE-_-NONE-",
-      "internal_id": 279970769
+      "internal_id": 112087681
     },
     {
       "Award ID": "36E77620F0003",
@@ -249,7 +269,7 @@
       "Transaction Description": "EO14042 - VETERANS INTEGRATED SERVICE NETWORK (VISN) 7 ENERGY SAVINGS PERFORMANCE CONTRACT (ESPC)",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
-      "internal_id": 280471247
+      "internal_id": 112628571
     },
     {
       "Award ID": "89233218CNA000001",
@@ -259,7 +279,7 @@
       "Transaction Description": "LOS ALAMOS NATIONAL LABORATORY MANAGEMENT AND OPERATING CONTRACT",
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_89233218CNA000001_8900_-NONE-_-NONE-",
-      "internal_id": 292027610
+      "internal_id": 125570541
     },
     {
       "Award ID": "DENA0002839",
@@ -269,7 +289,7 @@
       "Transaction Description": "HONEYWELL - MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS - CONTRACT NO. DE-NA0002839",
       "Action Date": "2026-11-27",
       "generated_internal_id": "CONT_AWD_DENA0002839_8900_-NONE-_-NONE-",
-      "internal_id": 295526997
+      "internal_id": 129073882
     },
     {
       "Award ID": "205AE927F00010",
@@ -279,27 +299,7 @@
       "Transaction Description": "Z16 ENTERPRISE SERVER MAINFRAME INFRASTRUCTURE TWENTY-FOUR (24) GENERAL PURPOSE CENTRAL PROCESSOR ENGINE AND LICENSE AGREEMENTS.",
       "Action Date": "2026-12-01",
       "generated_internal_id": "CONT_AWD_205AE927F00010_2050_2032H523D00007_2050",
-      "internal_id": 368394294
-    },
-    {
-      "Award ID": "DEAC5207NA27344",
-      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-      "Transaction Amount": 38609238.4,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 295477233
-    },
-    {
-      "Award ID": "HHSM500T0002",
-      "Recipient Name": "QLARANT INTEGRITY SOLUTIONS LLC",
-      "Transaction Amount": 38474215.0,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Transaction Description": "UPIC SWJ",
-      "Action Date": "2026-11-29",
-      "generated_internal_id": "CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
-      "internal_id": 306880879
+      "internal_id": 189551324
     }
   ]
 }
