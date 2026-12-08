@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-07T13:43:55Z",
+  "pulled": "2026-12-08T14:37:10Z",
   "results": [
     {
       "Award ID": "70CDCR26C00000016",
@@ -80,16 +80,6 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_70B01C27F00000004_7014_70B01C26D00000019_7014",
       "internal_id": 124683669
-    },
-    {
-      "Award ID": "89303924FEM400054",
-      "Recipient Name": "CENTRAL PLATEAU CLEANUP COMPANY, LLC",
-      "Transaction Amount": 101808889.24,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "HANFORD CENTRAL PLATEAU CLEANUP CONTRACT - TASK ORDER 7 - END STATES & BASE OPS. THE PURPOSE OF THIS MODIFICATION IS TO ADD $101,808,889.24 IN INCREMENTAL FUNDING (REQ 27EM000159) FOR UNINTERRUPTED SUPPORT FOR CENTRAL PLATEAU THROUGH FEBRUARY",
-      "Action Date": "2026-11-23",
-      "generated_internal_id": "CONT_AWD_89303924FEM400054_8900_89303320DEM000030_8900",
-      "internal_id": 125581452
     },
     {
       "Award ID": "75FCMC26C0015",
@@ -202,16 +192,6 @@
       "internal_id": 125356708
     },
     {
-      "Award ID": "140RR027C0003",
-      "Recipient Name": "NW CONSTRUCTION, INC",
-      "Transaction Amount": 49123167.0,
-      "Awarding Agency": "Department of the Interior",
-      "Transaction Description": "DK HEART BUTTE DAM SAFETY MODIFICATION",
-      "Action Date": "2026-11-23",
-      "generated_internal_id": "CONT_AWD_140RR027C0003_1406_-NONE-_-NONE-",
-      "internal_id": 109932223
-    },
-    {
       "Award ID": "36E77620F0003",
       "Recipient Name": "AMERESCO INC",
       "Transaction Amount": 44044318.31,
@@ -220,16 +200,6 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
       "internal_id": 112628571
-    },
-    {
-      "Award ID": "47QFCA24F0002",
-      "Recipient Name": "PERATON INC.",
-      "Transaction Amount": 43564356.0,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "THE PURPOSES OF THIS MODIFICATION ARE TO UPDATE TASK ORDER SECTION B.6.1 AND TO INCREMENTALLY FUND OPTION PERIOD 3 (OP3).",
-      "Action Date": "2026-11-23",
-      "generated_internal_id": "CONT_AWD_47QFCA24F0002_4732_47QTCK18D0011_4732",
-      "internal_id": 113249421
     },
     {
       "Award ID": "36C10B24F0305",
@@ -300,6 +270,36 @@
       "Action Date": "2026-12-01",
       "generated_internal_id": "CONT_AWD_205AE927F00010_2050_2032H523D00007_2050",
       "internal_id": 189551324
+    },
+    {
+      "Award ID": "DEAC5207NA27344",
+      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+      "Transaction Amount": 38609238.4,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
+      "Action Date": "2026-11-27",
+      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
+      "internal_id": 129024118
+    },
+    {
+      "Award ID": "HHSM500T0002",
+      "Recipient Name": "QLARANT INTEGRITY SOLUTIONS LLC",
+      "Transaction Amount": 38474215.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "UPIC SWJ",
+      "Action Date": "2026-11-29",
+      "generated_internal_id": "CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
+      "internal_id": 140472478
+    },
+    {
+      "Award ID": "47QFCA22F0056",
+      "Recipient Name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+      "Transaction Amount": 35903034.81,
+      "Awarding Agency": "General Services Administration",
+      "Transaction Description": "ALECS",
+      "Action Date": "2026-11-30",
+      "generated_internal_id": "CONT_AWD_47QFCA22F0056_4732_47QFCA22D0163_4732",
+      "internal_id": 113249353
     }
   ]
 }
