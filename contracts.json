@@ -1,6 +1,16 @@
 {
-  "pulled": "2026-12-08T14:37:10Z",
+  "pulled": "2026-12-09T16:56:46Z",
   "results": [
+    {
+      "Award ID": "70CDCR27FC0000001",
+      "Recipient Name": "CSI AVIATION, INC",
+      "Transaction Amount": 1068180412.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "THE PURPOSE OF MODIFICATION P00002 IS TO ADD FUNDING TO DEDICATED CHARTERED FLIGHT SERVICES IN SUPPORTING ENFORCEMENT AND REMOVAL OPERATIONS (ERO) UNDER THE ICE AIR PROGRAM.",
+      "Action Date": "2026-12-07",
+      "generated_internal_id": "CONT_AWD_70CDCR27FC0000001_7012_70CDCR24A00000001_7012",
+      "internal_id": 124702057
+    },
     {
       "Award ID": "70CDCR26C00000016",
       "Recipient Name": "AMENTUM SERVICES, INC.",
@@ -20,6 +30,16 @@
       "Action Date": "2026-11-27",
       "generated_internal_id": "CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-",
       "internal_id": 129023207
+    },
+    {
+      "Award ID": "80MSFC23CA014",
+      "Recipient Name": "BLUE ORIGIN MANUFACTURING, LLC",
+      "Transaction Amount": 230005659.0,
+      "Awarding Agency": "National Aeronautics and Space Administration",
+      "Transaction Description": "RAPID DDTE AND DEMONSTRATION OF SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
+      "Action Date": "2026-12-04",
+      "generated_internal_id": "CONT_AWD_80MSFC23CA014_8000_-NONE-_-NONE-",
+      "internal_id": 125354959
     },
     {
       "Award ID": "70B01C27F00000003",
@@ -82,16 +102,6 @@
       "internal_id": 124683669
     },
     {
-      "Award ID": "75FCMC26C0015",
-      "Recipient Name": "HEALTHEDGE SOFTWARE, INC.",
-      "Transaction Amount": 90575403.24,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Transaction Description": "THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) SEEKS TO REPLATFORM ITS MEDICARE FEE-FOR-SERVICE (FFS) CLAIMS ADJUDICATION ENVIRONMENT BY REPLACING FOUR LEGACY COBOL-BASED SYSTEMS -- THE MULTI-CARRIER SYSTEM (MCS), FISCAL INTERMEDIARY SHARED SYSTE",
-      "Action Date": "2026-11-24",
-      "generated_internal_id": "CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-",
-      "internal_id": 125058918
-    },
-    {
       "Award ID": "47PB5227C0001",
       "Recipient Name": "CHRISTMAN COMPANY, THE",
       "Transaction Amount": 89806545.0,
@@ -100,16 +110,6 @@
       "Action Date": "2026-12-03",
       "generated_internal_id": "CONT_AWD_47PB5227C0001_4740_-NONE-_-NONE-",
       "internal_id": 189552460
-    },
-    {
-      "Award ID": "36C10X27K0129",
-      "Recipient Name": "MEDLINE INDUSTRIES, LP",
-      "Transaction Amount": 87139505.65,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Transaction Description": "EXPRESS REPORT: MEDICAL SURGICAL PRIME VENDOR EXPENDITURES FOR THE MONTH OF OCT 2026",
-      "Action Date": "2026-11-24",
-      "generated_internal_id": "CONT_AWD_36C10X27K0129_3600_36C10X23D0032_3600",
-      "internal_id": 112101312
     },
     {
       "Award ID": "DENA0003525",
@@ -162,6 +162,26 @@
       "internal_id": 129022991
     },
     {
+      "Award ID": "70Z03827FX0000005",
+      "Recipient Name": "GENERAL ELECTRIC COMPANY",
+      "Transaction Amount": 59339148.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "PROCUREMENT OF T700-401D ENGINES TO BE UTILIZED ON THE MH-60 MEDIUM RANGE RECOVERY HELICOPTER.",
+      "Action Date": "2026-12-07",
+      "generated_internal_id": "CONT_AWD_70Z03827FX0000005_7008_70Z03824DJ0000013_7008",
+      "internal_id": 189599609
+    },
+    {
+      "Award ID": "80GSFC23CA044",
+      "Recipient Name": "L3HARRIS TECHNOLOGIES, INC.",
+      "Transaction Amount": 57092123.0,
+      "Awarding Agency": "National Aeronautics and Space Administration",
+      "Transaction Description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION",
+      "Action Date": "2026-12-07",
+      "generated_internal_id": "CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
+      "internal_id": 125345127
+    },
+    {
       "Award ID": "HUDCPHI01077PHIT0001",
       "Recipient Name": "HONEYWELL INC",
       "Transaction Amount": 54710045.61,
@@ -170,6 +190,16 @@
       "Action Date": "2026-12-01",
       "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
       "internal_id": 141547560
+    },
+    {
+      "Award ID": "70B01C26F00001184",
+      "Recipient Name": "LMI CONSULTING, LLC",
+      "Transaction Amount": 52190412.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "PROFESSIONAL SUPPORT SERVICES II IN SUPPORT OF PMODS INFRASTRUCTURE PORTFOLIO OPT YR 1 EXERCISE",
+      "Action Date": "2026-12-07",
+      "generated_internal_id": "CONT_AWD_70B01C26F00001184_7014_GS00F041GA_4732",
+      "internal_id": 124683551
     },
     {
       "Award ID": "70B02C26F00000258",
@@ -182,16 +212,6 @@
       "internal_id": 124685213
     },
     {
-      "Award ID": "80NM0026F7025",
-      "Recipient Name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
-      "Transaction Amount": 50000000.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "JPL MOONFALL LUNAR DRONES (54-232663)",
-      "Action Date": "2026-11-24",
-      "generated_internal_id": "CONT_AWD_80NM0026F7025_8000_80NM0018D0004_8000",
-      "internal_id": 125356708
-    },
-    {
       "Award ID": "36E77620F0003",
       "Recipient Name": "AMERESCO INC",
       "Transaction Amount": 44044318.31,
@@ -200,16 +220,6 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
       "internal_id": 112628571
-    },
-    {
-      "Award ID": "36C10B24F0305",
-      "Recipient Name": "VETERANS EZ INFO INC.",
-      "Transaction Amount": 43426332.8,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Transaction Description": "P00010 - RE-ESTABLISHING CLIN 0005 T&M CEILING AND REALIGNING TO CLIN 2005, REALIGNING CLIN 3005 T&M CEILING AND REALIGNING TO CLIN 2005, EXERCISING OPTION PERIOD 2, AND EXTENDING THE POP ON CLIN 1005",
-      "Action Date": "2026-11-24",
-      "generated_internal_id": "CONT_AWD_36C10B24F0305_3600_47QTCA22D009N_4732",
-      "internal_id": 112087472
     },
     {
       "Award ID": "DEAC5207NA27344",
@@ -222,14 +232,14 @@
       "internal_id": 129024118
     },
     {
-      "Award ID": "36C10B25C0022",
-      "Recipient Name": "DOCUMENT STORAGE SYSTEMS, INC.",
-      "Transaction Amount": 41805537.03,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Transaction Description": "MODIFICATION TO EXERCISE OPTION",
-      "Action Date": "2026-11-24",
-      "generated_internal_id": "CONT_AWD_36C10B25C0022_3600_-NONE-_-NONE-",
-      "internal_id": 112087681
+      "Award ID": "70Z02322C93110001",
+      "Recipient Name": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+      "Transaction Amount": 42026900.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "OVER AND ABOVE MOD",
+      "Action Date": "2026-12-07",
+      "generated_internal_id": "CONT_AWD_70Z02322C93110001_7008_-NONE-_-NONE-",
+      "internal_id": 124782794
     },
     {
       "Award ID": "36E77620F0003",
@@ -290,16 +300,6 @@
       "Action Date": "2026-11-29",
       "generated_internal_id": "CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
       "internal_id": 140472478
-    },
-    {
-      "Award ID": "47QFCA22F0056",
-      "Recipient Name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
-      "Transaction Amount": 35903034.81,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "ALECS",
-      "Action Date": "2026-11-30",
-      "generated_internal_id": "CONT_AWD_47QFCA22F0056_4732_47QFCA22D0163_4732",
-      "internal_id": 113249353
     }
   ]
 }
