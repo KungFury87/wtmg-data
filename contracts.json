@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-09T16:56:46Z",
+  "pulled": "2026-12-10T18:28:37Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -122,16 +122,6 @@
       "internal_id": 129074001
     },
     {
-      "Award ID": "DEAC0908SR22470",
-      "Recipient Name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
-      "Transaction Amount": 74908453.18,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "SAVANNAH RIVER SITE MANAGEMENT & OPERATING (M&O) CONTRACT",
-      "Action Date": "2026-11-25",
-      "generated_internal_id": "CONT_AWD_DEAC0908SR22470_8900_-NONE-_-NONE-",
-      "internal_id": 129023322
-    },
-    {
       "Award ID": "75FCMC26C0019",
       "Recipient Name": "NOVITAS SOLUTIONS, INC.",
       "Transaction Amount": 73036938.0,
@@ -150,6 +140,16 @@
       "Action Date": "2026-12-03",
       "generated_internal_id": "CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-",
       "internal_id": 125345258
+    },
+    {
+      "Award ID": "70B01C27F00000011",
+      "Recipient Name": "WALSH FEDERAL LLC",
+      "Transaction Amount": 60000000.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "DESIGN-BUILD BROWNFIELD CHECKPOINT IN JAMUL, CA",
+      "Action Date": "2026-12-08",
+      "generated_internal_id": "CONT_AWD_70B01C27F00000011_7014_70B01C26D00000027_7014",
+      "internal_id": 189604669
     },
     {
       "Award ID": "DEAC0500OR22725",
@@ -200,16 +200,6 @@
       "Action Date": "2026-12-07",
       "generated_internal_id": "CONT_AWD_70B01C26F00001184_7014_GS00F041GA_4732",
       "internal_id": 124683551
-    },
-    {
-      "Award ID": "70B02C26F00000258",
-      "Recipient Name": "ADVANCED TECHNOLOGY SYSTEMS COMPANY, INC. (OF VIRGINIA)",
-      "Transaction Amount": 51289213.11,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "P00004 PHASE 2 FUNDING MOD",
-      "Action Date": "2026-11-25",
-      "generated_internal_id": "CONT_AWD_70B02C26F00000258_7014_70B02C23D00000024_7014",
-      "internal_id": 124685213
     },
     {
       "Award ID": "36E77620F0003",
@@ -300,6 +290,16 @@
       "Action Date": "2026-11-29",
       "generated_internal_id": "CONT_AWD_HHSM500T0002_7530_HHSM500201600080I_7530",
       "internal_id": 140472478
+    },
+    {
+      "Award ID": "47QFDA23F0016",
+      "Recipient Name": "DELOITTE CONSULTING LLP",
+      "Transaction Amount": 37330310.6,
+      "Awarding Agency": "General Services Administration",
+      "Transaction Description": "MBSOA RECOMPETE FY23 - OY4 EXERCISE",
+      "Action Date": "2026-12-08",
+      "generated_internal_id": "CONT_AWD_47QFDA23F0016_4732_47QTCK18D0029_4732",
+      "internal_id": 113249817
     }
   ]
 }
