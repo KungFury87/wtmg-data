@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-11T19:46:25Z",
+  "pulled": "2026-12-12T18:28:14Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -22,14 +22,14 @@
       "internal_id": 124701889
     },
     {
-      "Award ID": "DEAC0705ID14517",
-      "Recipient Name": "BATTELLE ENERGY ALLIANCE, LLC",
-      "Transaction Amount": 391830408.3,
+      "Award ID": "DEAC2701RV14136",
+      "Recipient Name": "BECHTEL NATIONAL, INC.",
+      "Transaction Amount": 268637120.92,
       "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE FUNDING FOR THE MAINTENANCE AND OPERATIONS OF THE IDAHO NATIONAL LABORATORY. ALL OTHER TERMS AND CONDITIONS REMAIN IN EFFECT AND UNCHANGED.",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-",
-      "internal_id": 129023207
+      "Transaction Description": "THIS MODIFICATION WILL UPDATE SECTION B, SUPPLIES OR SERVICES AND PRICES/COSTS TO OBLIGATE INCREMENTAL FUNDING UNDER PURCHASE REQUISITION NUMBER 27EM000222 IN THE TOTAL AMOUNT OF $268,637,120.92 FOR HIGH LEVEL WASTE (HLW) BASELINE.",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_DEAC2701RV14136_8900_-NONE-_-NONE-",
+      "internal_id": 129023786
     },
     {
       "Award ID": "80MSFC23CA014",
@@ -102,6 +102,26 @@
       "internal_id": 124683669
     },
     {
+      "Award ID": "89303925FEM400064",
+      "Recipient Name": "HANFORD TANK WASTE OPERATIONS & CLOSURE, LLC",
+      "Transaction Amount": 94834991.69,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "THIS MODIFICATION INCREMENTALLY FUNDS TASK ORDER 2 THROUGH FEBRUARY 27, 2027. THIS MODIFICATION INCREASES FUNDING BY $94,834,991.69 FROM $1,886,485,775.41 TO $1,981,320,767.10.",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_89303925FEM400064_8900_89303324DEM000096_8900",
+      "internal_id": 125581493
+    },
+    {
+      "Award ID": "DEAC0500OR22725",
+      "Recipient Name": "UT-BATTELLE LLC",
+      "Transaction Amount": 90403565.85,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+      "internal_id": 129022991
+    },
+    {
       "Award ID": "47PB5227C0001",
       "Recipient Name": "CHRISTMAN COMPANY, THE",
       "Transaction Amount": 89806545.0,
@@ -110,16 +130,6 @@
       "Action Date": "2026-12-03",
       "generated_internal_id": "CONT_AWD_47PB5227C0001_4740_-NONE-_-NONE-",
       "internal_id": 189552460
-    },
-    {
-      "Award ID": "DENA0003525",
-      "Recipient Name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
-      "Transaction Amount": 78151771.43,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF SANDIA NATIONAL LABORATORIES.",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
-      "internal_id": 129074001
     },
     {
       "Award ID": "75FCMC26C0019",
@@ -202,6 +212,26 @@
       "internal_id": 124683551
     },
     {
+      "Award ID": "DEAC0500OR22725",
+      "Recipient Name": "UT-BATTELLE LLC",
+      "Transaction Amount": 50216142.73,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
+      "internal_id": 129022991
+    },
+    {
+      "Award ID": "70CDCR26FR0000107",
+      "Recipient Name": "THE GEO GROUP, INC.",
+      "Transaction Amount": 49690017.51,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "THIS TASK ORDER PROVIDES DETENTION AND TRANSPORTATION SERVICES AT THE SOUTH TEXAS ICE IMMIGRATION PROCESSING CENTER. THE PURPOSE OF THIS MODIFICATION IS TO PROVIDE FUNDING FOR THESE SERVICES.",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_70CDCR26FR0000107_7012_70CDCR20D00000012_7012",
+      "internal_id": 124701997
+    },
+    {
       "Award ID": "36E77620F0003",
       "Recipient Name": "AMERESCO INC",
       "Transaction Amount": 44044318.31,
@@ -210,16 +240,6 @@
       "Action Date": "2026-11-30",
       "generated_internal_id": "CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900",
       "internal_id": 112628571
-    },
-    {
-      "Award ID": "DEAC5207NA27344",
-      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-      "Transaction Amount": 42251192.41,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 129024118
     },
     {
       "Award ID": "70Z02322C93110001",
@@ -252,16 +272,6 @@
       "internal_id": 125570541
     },
     {
-      "Award ID": "DENA0002839",
-      "Recipient Name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
-      "Transaction Amount": 39535457.03,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "HONEYWELL - MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS - CONTRACT NO. DE-NA0002839",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DENA0002839_8900_-NONE-_-NONE-",
-      "internal_id": 129073882
-    },
-    {
       "Award ID": "205AE927F00010",
       "Recipient Name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
       "Transaction Amount": 38888456.71,
@@ -270,16 +280,6 @@
       "Action Date": "2026-12-01",
       "generated_internal_id": "CONT_AWD_205AE927F00010_2050_2032H523D00007_2050",
       "internal_id": 189551324
-    },
-    {
-      "Award ID": "DEAC5207NA27344",
-      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-      "Transaction Amount": 38609238.4,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
-      "Action Date": "2026-11-27",
-      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 129024118
     },
     {
       "Award ID": "HHSM500T0002",
@@ -292,14 +292,14 @@
       "internal_id": 140472478
     },
     {
-      "Award ID": "47QFDA23F0016",
-      "Recipient Name": "DELOITTE CONSULTING LLP",
-      "Transaction Amount": 37330310.6,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "MBSOA RECOMPETE FY23 - OY4 EXERCISE",
-      "Action Date": "2026-12-08",
-      "generated_internal_id": "CONT_AWD_47QFDA23F0016_4732_47QTCK18D0029_4732",
-      "internal_id": 113249817
+      "Award ID": "DEAC0205CH11231",
+      "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
+      "Transaction Amount": 38045522.37,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "THIS IS A PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF LBNL. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE DOE APPROPRIATED FUNDS IN THE AMOUNT OF $38,045,522.37 (OPERATING $38,045,522.37 AND CONSTRUCTION $0).",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
+      "internal_id": 129022675
     }
   ]
 }
