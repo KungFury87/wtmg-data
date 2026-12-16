@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-15T23:22:13Z",
+  "pulled": "2026-12-16T14:32:35Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -60,16 +60,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_80MSFC23CA014_8000_-NONE-_-NONE-",
       "internal_id": 125354959
-    },
-    {
-      "Award ID": "80MSFC20C0052",
-      "Recipient Name": "THE BOEING COMPANY",
-      "Transaction Amount": 168066000.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
-      "Action Date": "2026-12-01",
-      "generated_internal_id": "CONT_AWD_80MSFC20C0052_8000_-NONE-_-NONE-",
-      "internal_id": 125354320
     },
     {
       "Award ID": "693KA826F00088",
@@ -152,6 +142,26 @@
       "internal_id": 189604669
     },
     {
+      "Award ID": "70B01C26F00000165",
+      "Recipient Name": "GRANITE CONSTRUCTION COMPANY",
+      "Transaction Amount": 59506881.74,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "LRT-4 BORDER WALL CONSTRUCTION TASK ORDER. THIS MOD ADDS NEW CONSTRUCTION REQUIREMENTS INCLUDING GAME FENCE, NEW PUMPS, PUMP STATION, BOLLARD PANELS, AND LOW WATER CROSSINGS.",
+      "Action Date": "2026-12-14",
+      "generated_internal_id": "CONT_AWD_70B01C26F00000165_7014_70B01C26D00000004_7014",
+      "internal_id": 124683352
+    },
+    {
+      "Award ID": "1333BJ21C00151002",
+      "Recipient Name": "REED TECHNOLOGY AND INFORMATION SERVICES LLC",
+      "Transaction Amount": 59500000.0,
+      "Awarding Agency": "Department of Commerce",
+      "Transaction Description": "PATENT DATA AND DOCUMENT MANAGEMENT (PDDM). THIS MODIFICATION IS TO INCREMENTAL FUND OY5.",
+      "Action Date": "2026-12-11",
+      "generated_internal_id": "CONT_AWD_1333BJ21C00151002_1344_-NONE-_-NONE-",
+      "internal_id": 109667468
+    },
+    {
       "Award ID": "70Z03827FX0000005",
       "Recipient Name": "GENERAL ELECTRIC COMPANY",
       "Transaction Amount": 59339148.0,
@@ -170,16 +180,6 @@
       "Action Date": "2026-12-07",
       "generated_internal_id": "CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
       "internal_id": 125345127
-    },
-    {
-      "Award ID": "HUDCPHI01077PHIT0001",
-      "Recipient Name": "HONEYWELL INC",
-      "Transaction Amount": 54710045.61,
-      "Awarding Agency": "Department of Housing and Urban Development",
-      "Transaction Description": "ENERGY SAVINGS PERFORMANCE CONTRACT",
-      "Action Date": "2026-12-01",
-      "generated_internal_id": "CONT_AWD_HUDCPHI01077PHIT0001_8600_DEAM3699EE73683_8900",
-      "internal_id": 141547560
     },
     {
       "Award ID": "70B01C26F00001184",
@@ -232,6 +232,16 @@
       "internal_id": 189650007
     },
     {
+      "Award ID": "80MSFC26C0012",
+      "Recipient Name": "UNITED LAUNCH SERVICES, LLC",
+      "Transaction Amount": 45170316.0,
+      "Awarding Agency": "National Aeronautics and Space Administration",
+      "Transaction Description": "CENTAUR UPPER STAGE FOR SPACE LAUNCH SYSTEM (SLS) TO BE PROVIDED IN SUPPORT OF THE ARTEMIS PROGRAM TO MEET NASA SLS PERFORMANCE SPECIFICATIONS AND TECHNICAL REQUIREMENTS.",
+      "Action Date": "2026-12-14",
+      "generated_internal_id": "CONT_AWD_80MSFC26C0012_8000_-NONE-_-NONE-",
+      "internal_id": 125355473
+    },
+    {
       "Award ID": "NNM16AA02C",
       "Recipient Name": "AEROJET ROCKETDYNE OF DE, INC",
       "Transaction Amount": 44050000.0,
@@ -250,6 +260,16 @@
       "Action Date": "2026-12-07",
       "generated_internal_id": "CONT_AWD_70Z02322C93110001_7008_-NONE-_-NONE-",
       "internal_id": 124782794
+    },
+    {
+      "Award ID": "70ZS0727FPCNI0004",
+      "Recipient Name": "THE HASKELL COMPANY",
+      "Transaction Amount": 40000000.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
+      "Action Date": "2026-12-14",
+      "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008",
+      "internal_id": 189675412
     },
     {
       "Award ID": "DENA0003525",
@@ -272,16 +292,6 @@
       "internal_id": 129024118
     },
     {
-      "Award ID": "205AE927F00010",
-      "Recipient Name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
-      "Transaction Amount": 38888456.71,
-      "Awarding Agency": "Department of the Treasury",
-      "Transaction Description": "Z16 ENTERPRISE SERVER MAINFRAME INFRASTRUCTURE TWENTY-FOUR (24) GENERAL PURPOSE CENTRAL PROCESSOR ENGINE AND LICENSE AGREEMENTS.",
-      "Action Date": "2026-12-01",
-      "generated_internal_id": "CONT_AWD_205AE927F00010_2050_2032H523D00007_2050",
-      "internal_id": 189551324
-    },
-    {
       "Award ID": "DEAC0205CH11231",
       "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
       "Transaction Amount": 38045522.37,
@@ -290,16 +300,6 @@
       "Action Date": "2026-12-10",
       "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
       "internal_id": 129022675
-    },
-    {
-      "Award ID": "47QFDA23F0016",
-      "Recipient Name": "DELOITTE CONSULTING LLP",
-      "Transaction Amount": 37330310.6,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "MBSOA RECOMPETE FY23 - OY4 EXERCISE",
-      "Action Date": "2026-12-08",
-      "generated_internal_id": "CONT_AWD_47QFDA23F0016_4732_47QTCK18D0029_4732",
-      "internal_id": 113249817
     }
   ]
 }
