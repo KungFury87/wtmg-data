@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-16T14:32:35Z",
+  "pulled": "2026-12-17T10:00:02Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -42,6 +42,16 @@
       "internal_id": 125354959
     },
     {
+      "Award ID": "70ZS0727FPCNI0003",
+      "Recipient Name": "WHITING-TURNER CONTRACTING COMPANY, THE",
+      "Transaction Amount": 200000000.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR US COAST GUARD (USCG) CYBER CAMPUS AND FACILITY UPGRADES",
+      "Action Date": "2026-12-15",
+      "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0003_7008_70Z04723DPCNI0006_7008",
+      "internal_id": 189680588
+    },
+    {
       "Award ID": "DENA0003525",
       "Recipient Name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
       "Transaction Amount": 188357071.11,
@@ -60,16 +70,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_80MSFC23CA014_8000_-NONE-_-NONE-",
       "internal_id": 125354959
-    },
-    {
-      "Award ID": "693KA826F00088",
-      "Recipient Name": "ROHDE & SCHWARZ USA, INC.",
-      "Transaction Amount": 136011847.45,
-      "Awarding Agency": "Department of Transportation",
-      "Transaction Description": "VCS HARDWARE ORDER ADJUSTMENTS/REVISION RVCS0017.12 AND NEW ORDERS RVCS00040.0, RVCS00041.0, RVCS00042.0, AND RVCS00043.0.",
-      "Action Date": "2026-12-02",
-      "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
-      "internal_id": 124561959
     },
     {
       "Award ID": "DENA0002839",
@@ -110,6 +110,16 @@
       "Action Date": "2026-12-03",
       "generated_internal_id": "CONT_AWD_47PB5227C0001_4740_-NONE-_-NONE-",
       "internal_id": 189552460
+    },
+    {
+      "Award ID": "7200AA23M00003",
+      "Recipient Name": "GLOBAL SOLUTIONS VENTURES, LLC",
+      "Transaction Amount": 85208726.8,
+      "Awarding Agency": "Department of State",
+      "Transaction Description": "MODIFICATION TO ADMINISTRATIVELY MOVE FUNDING FROM USAID TO STATE SYSTEMS FOR CONTINUED SUPPORT OF SERVICING AND MANAGEMENT OF USAID AWARD (19AQMM27F0008)",
+      "Action Date": "2026-12-11",
+      "generated_internal_id": "CONT_AWD_7200AA23M00003_7200_47QRAD20D1100_4732",
+      "internal_id": 124912394
     },
     {
       "Award ID": "DEAC3608GO28308",
@@ -180,6 +190,16 @@
       "Action Date": "2026-12-07",
       "generated_internal_id": "CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
       "internal_id": 125345127
+    },
+    {
+      "Award ID": "15F06723F0000103",
+      "Recipient Name": "ACTION FACILITIES MANAGEMENT INC",
+      "Transaction Amount": 54059990.96,
+      "Awarding Agency": "Department of Justice",
+      "Transaction Description": "THE JEH FACILITY AND 43 OFFSITE FACILITIES OF THE NCRS OPERATIONS AND MAINTENANCE TO MAINTAIN FACILITY OPERATIONAL STATUS FOR MISSION SUPPORT.",
+      "Action Date": "2026-12-15",
+      "generated_internal_id": "CONT_AWD_15F06723F0000103_1549_GS06Q16BQDS102_4732",
+      "internal_id": 110346086
     },
     {
       "Award ID": "70B01C26F00001184",
@@ -280,26 +300,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
       "internal_id": 129074001
-    },
-    {
-      "Award ID": "DEAC5207NA27344",
-      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-      "Transaction Amount": 39159956.56,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 129024118
-    },
-    {
-      "Award ID": "DEAC0205CH11231",
-      "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
-      "Transaction Amount": 38045522.37,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THIS IS A PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF LBNL. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE DOE APPROPRIATED FUNDS IN THE AMOUNT OF $38,045,522.37 (OPERATING $38,045,522.37 AND CONSTRUCTION $0).",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
-      "internal_id": 129022675
     }
   ]
 }
