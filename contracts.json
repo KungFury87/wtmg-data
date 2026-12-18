@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-17T10:00:02Z",
+  "pulled": "2026-12-18T09:47:54Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -102,16 +102,6 @@
       "internal_id": 129022991
     },
     {
-      "Award ID": "47PB5227C0001",
-      "Recipient Name": "CHRISTMAN COMPANY, THE",
-      "Transaction Amount": 89806545.0,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "CONSTRUCTION SERVICES FOR THE ARMED FORCES RETIREMENT HOME SHERIDAN HALL BUILDING RENOVATION LOCATED AT 3700 NORTH CAPITOL STREET NW, WASHINGTON, DISTRICT OF COLUMBIA 20011-8400",
-      "Action Date": "2026-12-03",
-      "generated_internal_id": "CONT_AWD_47PB5227C0001_4740_-NONE-_-NONE-",
-      "internal_id": 189552460
-    },
-    {
       "Award ID": "7200AA23M00003",
       "Recipient Name": "GLOBAL SOLUTIONS VENTURES, LLC",
       "Transaction Amount": 85208726.8,
@@ -130,16 +120,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DEAC3608GO28308_8900_-NONE-_-NONE-",
       "internal_id": 129023897
-    },
-    {
-      "Award ID": "80GSFC24CA001",
-      "Recipient Name": "LOCKHEED MARTIN CORP",
-      "Transaction Amount": 68368156.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "DESIGN BUILD AND DELIVER 3 GEOXO SPACECRAFT",
-      "Action Date": "2026-12-03",
-      "generated_internal_id": "CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-",
-      "internal_id": 125345258
     },
     {
       "Award ID": "70B01C27F00000011",
@@ -300,6 +280,26 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
       "internal_id": 129074001
+    },
+    {
+      "Award ID": "DEAC5207NA27344",
+      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+      "Transaction Amount": 39159956.56,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
+      "Action Date": "2026-12-11",
+      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
+      "internal_id": 129024118
+    },
+    {
+      "Award ID": "DEAC0205CH11231",
+      "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
+      "Transaction Amount": 38045522.37,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "THIS IS A PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF LBNL. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE DOE APPROPRIATED FUNDS IN THE AMOUNT OF $38,045,522.37 (OPERATING $38,045,522.37 AND CONSTRUCTION $0).",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
+      "internal_id": 129022675
     }
   ]
 }
