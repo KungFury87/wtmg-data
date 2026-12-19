@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-18T09:47:54Z",
+  "pulled": "2026-12-19T09:22:27Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -30,16 +30,6 @@
       "Action Date": "2026-12-10",
       "generated_internal_id": "CONT_AWD_NNK17MA01T_8000_NNK14MA74C_8000",
       "internal_id": 145076664
-    },
-    {
-      "Award ID": "80MSFC23CA014",
-      "Recipient Name": "BLUE ORIGIN MANUFACTURING, LLC",
-      "Transaction Amount": 230005659.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "RAPID DDTE AND DEMONSTRATION OF SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
-      "Action Date": "2026-12-04",
-      "generated_internal_id": "CONT_AWD_80MSFC23CA014_8000_-NONE-_-NONE-",
-      "internal_id": 125354959
     },
     {
       "Award ID": "70ZS0727FPCNI0003",
@@ -102,6 +92,16 @@
       "internal_id": 129022991
     },
     {
+      "Award ID": "15JPSS19F00000507",
+      "Recipient Name": "AT&T ENTERPRISES, LLC",
+      "Transaction Amount": 90020193.15,
+      "Awarding Agency": "Department of Justice",
+      "Transaction Description": "DOJ CONSOLIDATED ENTERPRISE INFRASTRUCTURE SOLUTIONS (JCOTS, JUTNET, DATA, VOICE, DMZ, ETC)",
+      "Action Date": "2026-12-15",
+      "generated_internal_id": "CONT_AWD_15JPSS19F00000507_1501_GS00Q17NSD3000_4732",
+      "internal_id": 110394087
+    },
+    {
       "Award ID": "7200AA23M00003",
       "Recipient Name": "GLOBAL SOLUTIONS VENTURES, LLC",
       "Transaction Amount": 85208726.8,
@@ -160,6 +160,16 @@
       "Action Date": "2026-12-07",
       "generated_internal_id": "CONT_AWD_70Z03827FX0000005_7008_70Z03824DJ0000013_7008",
       "internal_id": 189599609
+    },
+    {
+      "Award ID": "70ZS0827F43000001",
+      "Recipient Name": "GILBANE FEDERAL",
+      "Transaction Amount": 58569049.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "DESIGN AND CONSTRUCT FACILITIES TO MOOR UP TO TWO ARCTIC SECURITY CUTTERS LOCATED ON USCG BASE KODIAK, KODIAK ISLAND, ALASKA.",
+      "Action Date": "2026-12-16",
+      "generated_internal_id": "CONT_AWD_70ZS0827F43000001_7008_70Z04723DPCNI0007_7008",
+      "internal_id": 189742953
     },
     {
       "Award ID": "80GSFC23CA044",
@@ -290,16 +300,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
       "internal_id": 129024118
-    },
-    {
-      "Award ID": "DEAC0205CH11231",
-      "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
-      "Transaction Amount": 38045522.37,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THIS IS A PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF LBNL. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE DOE APPROPRIATED FUNDS IN THE AMOUNT OF $38,045,522.37 (OPERATING $38,045,522.37 AND CONSTRUCTION $0).",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
-      "internal_id": 129022675
     }
   ]
 }
