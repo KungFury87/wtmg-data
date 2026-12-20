@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-19T09:22:27Z",
+  "pulled": "2026-12-20T09:30:21Z",
   "results": [
     {
       "Award ID": "70CDCR27FC0000001",
@@ -108,8 +108,8 @@
       "Awarding Agency": "Department of State",
       "Transaction Description": "MODIFICATION TO ADMINISTRATIVELY MOVE FUNDING FROM USAID TO STATE SYSTEMS FOR CONTINUED SUPPORT OF SERVICING AND MANAGEMENT OF USAID AWARD (19AQMM27F0008)",
       "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_7200AA23M00003_7200_47QRAD20D1100_4732",
-      "internal_id": 124912394
+      "generated_internal_id": "CONT_AWD_7200AA23M00003_1900_47QRAD20D1100_4732",
+      "internal_id": 190124694
     },
     {
       "Award ID": "DEAC3608GO28308",
@@ -120,6 +120,16 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DEAC3608GO28308_8900_-NONE-_-NONE-",
       "internal_id": 129023897
+    },
+    {
+      "Award ID": "70FA3127F00000002",
+      "Recipient Name": "SALIENT CRGT, INC.",
+      "Transaction Amount": 83628476.6,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "NFIP IT BUSINESS PLATFORM (NIBP) PIVOT OPERATIONS & MAINTENANCE",
+      "Action Date": "2026-12-18",
+      "generated_internal_id": "CONT_AWD_70FA3127F00000002_7022_70FA3126A00000002_7022",
+      "internal_id": 190124539
     },
     {
       "Award ID": "70B01C27F00000011",
@@ -202,6 +212,16 @@
       "internal_id": 124683551
     },
     {
+      "Award ID": "28321327FA0010017",
+      "Recipient Name": "DELL MARKETING L.P.",
+      "Transaction Amount": 52111811.13,
+      "Awarding Agency": "Social Security Administration",
+      "Transaction Description": "MICROSOFT ENTERPRISE AGREEMENT (EA) BPA - CALL ORDER FOR SUBSCRIPTION AND MAINTENANCE ON MICROSOFT EA BPA SOFTWARE.",
+      "Action Date": "2026-12-18",
+      "generated_internal_id": "CONT_AWD_28321327FA0010017_2800_28321327A00040002_2800",
+      "internal_id": 190119430
+    },
+    {
       "Award ID": "DEAC0705ID14517",
       "Recipient Name": "BATTELLE ENERGY ALLIANCE, LLC",
       "Transaction Amount": 51233524.92,
@@ -280,26 +300,6 @@
       "Action Date": "2026-12-14",
       "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008",
       "internal_id": 189675412
-    },
-    {
-      "Award ID": "DENA0003525",
-      "Recipient Name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
-      "Transaction Amount": 39656984.45,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF SANDIA NATIONAL LABORATORIES.",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
-      "internal_id": 129074001
-    },
-    {
-      "Award ID": "DEAC5207NA27344",
-      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
-      "Transaction Amount": 39159956.56,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
-      "internal_id": 129024118
     }
   ]
 }
