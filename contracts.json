@@ -1,16 +1,6 @@
 {
-  "pulled": "2026-12-21T10:48:06Z",
+  "pulled": "2026-12-22T10:25:20Z",
   "results": [
-    {
-      "Award ID": "70CDCR27FC0000001",
-      "Recipient Name": "CSI AVIATION, INC",
-      "Transaction Amount": 1068180412.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "THE PURPOSE OF MODIFICATION P00002 IS TO ADD FUNDING TO DEDICATED CHARTERED FLIGHT SERVICES IN SUPPORTING ENFORCEMENT AND REMOVAL OPERATIONS (ERO) UNDER THE ICE AIR PROGRAM.",
-      "Action Date": "2026-12-07",
-      "generated_internal_id": "CONT_AWD_70CDCR27FC0000001_7012_70CDCR24A00000001_7012",
-      "internal_id": 124702057
-    },
     {
       "Award ID": "DEAC2701RV14136",
       "Recipient Name": "BECHTEL NATIONAL, INC.",
@@ -162,16 +152,6 @@
       "internal_id": 109667468
     },
     {
-      "Award ID": "70Z03827FX0000005",
-      "Recipient Name": "GENERAL ELECTRIC COMPANY",
-      "Transaction Amount": 59339148.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "PROCUREMENT OF T700-401D ENGINES TO BE UTILIZED ON THE MH-60 MEDIUM RANGE RECOVERY HELICOPTER.",
-      "Action Date": "2026-12-07",
-      "generated_internal_id": "CONT_AWD_70Z03827FX0000005_7008_70Z03824DJ0000013_7008",
-      "internal_id": 189599609
-    },
-    {
       "Award ID": "70ZS0827F43000001",
       "Recipient Name": "GILBANE FEDERAL",
       "Transaction Amount": 58569049.0,
@@ -180,16 +160,6 @@
       "Action Date": "2026-12-16",
       "generated_internal_id": "CONT_AWD_70ZS0827F43000001_7008_70Z04723DPCNI0007_7008",
       "internal_id": 189742953
-    },
-    {
-      "Award ID": "80GSFC23CA044",
-      "Recipient Name": "L3HARRIS TECHNOLOGIES, INC.",
-      "Transaction Amount": 57092123.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "GEOXO IMAGER (GXI) INSTRUMENT IMPLEMENTATION",
-      "Action Date": "2026-12-07",
-      "generated_internal_id": "CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-",
-      "internal_id": 125345127
     },
     {
       "Award ID": "15F06723F0000103",
@@ -202,14 +172,14 @@
       "internal_id": 110346086
     },
     {
-      "Award ID": "70B01C26F00001184",
-      "Recipient Name": "LMI CONSULTING, LLC",
-      "Transaction Amount": 52190412.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "PROFESSIONAL SUPPORT SERVICES II IN SUPPORT OF PMODS INFRASTRUCTURE PORTFOLIO OPT YR 1 EXERCISE",
-      "Action Date": "2026-12-07",
-      "generated_internal_id": "CONT_AWD_70B01C26F00001184_7014_GS00F041GA_4732",
-      "internal_id": 124683551
+      "Award ID": "19AQMM19C0135",
+      "Recipient Name": "LDRM LLC",
+      "Transaction Amount": 52818857.0,
+      "Awarding Agency": "Department of State",
+      "Transaction Description": "VISA SUPPORT SERVICES (VSS) AT THE NATIONAL VISA CENTER (NVC) AND KENTUCKY CONSULAR CENTER (KCC)",
+      "Action Date": "2026-12-14",
+      "generated_internal_id": "CONT_AWD_19AQMM19C0135_1900_-NONE-_-NONE-",
+      "internal_id": 110815857
     },
     {
       "Award ID": "28321327FA0010017",
@@ -282,16 +252,6 @@
       "internal_id": 145103552
     },
     {
-      "Award ID": "70Z02322C93110001",
-      "Recipient Name": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
-      "Transaction Amount": 42026900.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "OVER AND ABOVE MOD",
-      "Action Date": "2026-12-07",
-      "generated_internal_id": "CONT_AWD_70Z02322C93110001_7008_-NONE-_-NONE-",
-      "internal_id": 124782794
-    },
-    {
       "Award ID": "70ZS0727FPCNI0004",
       "Recipient Name": "THE HASKELL COMPANY",
       "Transaction Amount": 40000000.0,
@@ -300,6 +260,46 @@
       "Action Date": "2026-12-14",
       "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008",
       "internal_id": 189675412
+    },
+    {
+      "Award ID": "DENA0003525",
+      "Recipient Name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
+      "Transaction Amount": 39656984.45,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF SANDIA NATIONAL LABORATORIES.",
+      "Action Date": "2026-12-11",
+      "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
+      "internal_id": 129074001
+    },
+    {
+      "Award ID": "DEAC5207NA27344",
+      "Recipient Name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+      "Transaction Amount": 39159956.56,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY",
+      "Action Date": "2026-12-11",
+      "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
+      "internal_id": 129024118
+    },
+    {
+      "Award ID": "2099AC26F00075",
+      "Recipient Name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "Transaction Amount": 38367350.99,
+      "Awarding Agency": "Department of the Treasury",
+      "Transaction Description": "TCLOUD TO7: ADDITIONAL FUNDING [0008,0020,0025]",
+      "Action Date": "2026-12-18",
+      "generated_internal_id": "CONT_AWD_2099AC26F00075_2099_2032H523A00010_2050",
+      "internal_id": 111197427
+    },
+    {
+      "Award ID": "DEAC0205CH11231",
+      "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
+      "Transaction Amount": 38045522.37,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "THIS IS A PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF LBNL. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE DOE APPROPRIATED FUNDS IN THE AMOUNT OF $38,045,522.37 (OPERATING $38,045,522.37 AND CONSTRUCTION $0).",
+      "Action Date": "2026-12-10",
+      "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
+      "internal_id": 129022675
     }
   ]
 }
