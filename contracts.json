@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-22T10:25:20Z",
+  "pulled": "2026-12-23T10:20:27Z",
   "results": [
     {
       "Award ID": "DEAC2701RV14136",
@@ -122,14 +122,34 @@
       "internal_id": 190124539
     },
     {
-      "Award ID": "70B01C27F00000011",
-      "Recipient Name": "WALSH FEDERAL LLC",
-      "Transaction Amount": 60000000.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "DESIGN-BUILD BROWNFIELD CHECKPOINT IN JAMUL, CA",
-      "Action Date": "2026-12-08",
-      "generated_internal_id": "CONT_AWD_70B01C27F00000011_7014_70B01C26D00000027_7014",
-      "internal_id": 189604669
+      "Award ID": "36C10X27K0141",
+      "Recipient Name": "MEDLINE INDUSTRIES, LP",
+      "Transaction Amount": 75585969.65,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "EXPRESS REPORT: MEDICAL SURGICAL PRIME VENDOR EXPENDITURES FOR THE MONTH OF NOV 2026",
+      "Action Date": "2026-12-21",
+      "generated_internal_id": "CONT_AWD_36C10X27K0141_3600_36C10X23D0032_3600",
+      "internal_id": 190373003
+    },
+    {
+      "Award ID": "36C10B23F0039",
+      "Recipient Name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+      "Transaction Amount": 72839401.17,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "P00026 EXERCISE OPTION PERIOD 4",
+      "Action Date": "2026-12-21",
+      "generated_internal_id": "CONT_AWD_36C10B23F0039_3600_GS35F110DA_4732",
+      "internal_id": 112086798
+    },
+    {
+      "Award ID": "75FCMC24C0005",
+      "Recipient Name": "CGS ADMINISTRATORS, LLC",
+      "Transaction Amount": 70490233.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "JURISDICTION J15 A/B MAC",
+      "Action Date": "2026-12-21",
+      "generated_internal_id": "CONT_AWD_75FCMC24C0005_7530_-NONE-_-NONE-",
+      "internal_id": 125058455
     },
     {
       "Award ID": "70B01C26F00000165",
@@ -280,26 +300,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-",
       "internal_id": 129024118
-    },
-    {
-      "Award ID": "2099AC26F00075",
-      "Recipient Name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
-      "Transaction Amount": 38367350.99,
-      "Awarding Agency": "Department of the Treasury",
-      "Transaction Description": "TCLOUD TO7: ADDITIONAL FUNDING [0008,0020,0025]",
-      "Action Date": "2026-12-18",
-      "generated_internal_id": "CONT_AWD_2099AC26F00075_2099_2032H523A00010_2050",
-      "internal_id": 111197427
-    },
-    {
-      "Award ID": "DEAC0205CH11231",
-      "Recipient Name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
-      "Transaction Amount": 38045522.37,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THIS IS A PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF LBNL. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE DOE APPROPRIATED FUNDS IN THE AMOUNT OF $38,045,522.37 (OPERATING $38,045,522.37 AND CONSTRUCTION $0).",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_DEAC0205CH11231_8900_-NONE-_-NONE-",
-      "internal_id": 129022675
     }
   ]
 }
