@@ -1,25 +1,45 @@
 {
-  "pulled": "2026-12-24T10:36:07Z",
+  "pulled": "2026-12-25T10:44:27Z",
   "results": [
     {
-      "Award ID": "DEAC2701RV14136",
-      "Recipient Name": "BECHTEL NATIONAL, INC.",
-      "Transaction Amount": 268637120.92,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THIS MODIFICATION WILL UPDATE SECTION B, SUPPLIES OR SERVICES AND PRICES/COSTS TO OBLIGATE INCREMENTAL FUNDING UNDER PURCHASE REQUISITION NUMBER 27EM000222 IN THE TOTAL AMOUNT OF $268,637,120.92 FOR HIGH LEVEL WASTE (HLW) BASELINE.",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_DEAC2701RV14136_8900_-NONE-_-NONE-",
-      "internal_id": 129023786
+      "Award ID": "36C10X27N0041",
+      "Recipient Name": "QTC MEDICAL SERVICES INC",
+      "Transaction Amount": 349932016.53,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "MEDICAL DISABILITY EXAMINATIONS - TO FY27 REGION 1 FUNDING| MEDICAL DISABILITY EXAMINATION(MDE) CONTRACTS | DEPARTMENT OF VETERANS AFFAIRS (VA) VETERANS BENEFITS ADMINISTRATION (VBA) MEDICAL DISABILITY EXAMINATION OFFICE(MDEO)",
+      "Action Date": "2026-12-23",
+      "generated_internal_id": "CONT_AWD_36C10X27N0041_3600_36C10X25D0003_3600",
+      "internal_id": 190445134
     },
     {
-      "Award ID": "NNK17MA01T",
-      "Recipient Name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
-      "Transaction Amount": 250000000.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "THE COMMERCIAL CREW PROGRAM (CCP) COMMERCIAL CREW TRANSPORTATION CAPABILITY (CCTCAP) CONTRACT WILL PROVIDE COMPLETION OF THE DESIGN, DEVELOPMENT, TEST, EVALUATION, AND CERTIFICATION OF AN INTEGRATED CREW TRANSPORTATION SYSTEM (CTS).",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_NNK17MA01T_8000_NNK14MA74C_8000",
-      "internal_id": 145076664
+      "Award ID": "36C10X27N0042",
+      "Recipient Name": "QTC MEDICAL SERVICES INC",
+      "Transaction Amount": 266977432.33,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "MEDICAL DISABILITY EXAMINATIONS - TO FY27 REGION 3 FUNDING| MEDICAL DISABILITY EXAMINATION(MDE)CONTRACTS | DEPARTMENT OF VETERANS AFFAIRS (VA) VETERANS BENEFITS ADMINISTRATION (VBA) MEDICAL DISABILITY EXAMINATION OFFICE(MDEO)",
+      "Action Date": "2026-12-23",
+      "generated_internal_id": "CONT_AWD_36C10X27N0042_3600_36C10X25D0003_3600",
+      "internal_id": 190445135
+    },
+    {
+      "Award ID": "36C10X27N0040",
+      "Recipient Name": "QTC MEDICAL SERVICES INC",
+      "Transaction Amount": 262301618.92,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "MEDICAL DISABILITY EXAMINATIONS - TO FY27 REGION 1 FUNDING| MEDICAL DISABILITY EXAMINATION(MDE)CONTRACTS | DEPARTMENT OF VETERANS AFFAIRS (VA) VETERANS BENEFITS ADMINISTRATION (VBA) MEDICAL DISABILITY EXAMINATION OFFICE(MDEO)",
+      "Action Date": "2026-12-23",
+      "generated_internal_id": "CONT_AWD_36C10X27N0040_3600_36C10X25D0003_3600",
+      "internal_id": 190445133
+    },
+    {
+      "Award ID": "693KA826F00088",
+      "Recipient Name": "ROHDE & SCHWARZ USA, INC.",
+      "Transaction Amount": 232080894.96,
+      "Awarding Agency": "Department of Transportation",
+      "Transaction Description": "VCS HARDWARE ORDER ADJUSTMENTS/REVISION RVCS0014.10, RVCS0019.1, RVCS0021.1, RVCS0030.4, RVCS0031.5, RVCS0039.1.  INCORPORATE NEW ORDERS RVCS0045.0 AND RVCS0046.0. FUNDING IS OBLIGATED FOR HARDWARE AND T&M SUPPORT CLINS.",
+      "Action Date": "2026-12-23",
+      "generated_internal_id": "CONT_AWD_693KA826F00088_6920_693KA826D00002_6920",
+      "internal_id": 124561959
     },
     {
       "Award ID": "70ZS0727FPCNI0003",
@@ -52,6 +72,16 @@
       "internal_id": 125354959
     },
     {
+      "Award ID": "36C10X27N0043",
+      "Recipient Name": "QTC MEDICAL SERVICES INC",
+      "Transaction Amount": 147075734.98,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "MEDICAL DISABILITY EXAMINATIONS - TO FY27 REGION 4 FUNDING| MEDICAL DISABILITY EXAMINATION(MDE)CONTRACTS | DEPARTMENT OF VETERANS AFFAIRS (VA) VETERANS BENEFITS ADMINISTRATION (VBA) MEDICAL DISABILITY EXAMINATION OFFICE(MDEO)",
+      "Action Date": "2026-12-23",
+      "generated_internal_id": "CONT_AWD_36C10X27N0043_3600_36C10X25D0003_3600",
+      "internal_id": 190445136
+    },
+    {
       "Award ID": "693KA825C00011",
       "Recipient Name": "FREQUENTIS USA, INC",
       "Transaction Amount": 127259461.28,
@@ -70,26 +100,6 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_DENA0002839_8900_-NONE-_-NONE-",
       "internal_id": 129073882
-    },
-    {
-      "Award ID": "89303925FEM400064",
-      "Recipient Name": "HANFORD TANK WASTE OPERATIONS & CLOSURE, LLC",
-      "Transaction Amount": 94834991.69,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THIS MODIFICATION INCREMENTALLY FUNDS TASK ORDER 2 THROUGH FEBRUARY 27, 2027. THIS MODIFICATION INCREASES FUNDING BY $94,834,991.69 FROM $1,886,485,775.41 TO $1,981,320,767.10.",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_89303925FEM400064_8900_89303324DEM000096_8900",
-      "internal_id": 125581493
-    },
-    {
-      "Award ID": "DEAC0500OR22725",
-      "Recipient Name": "UT-BATTELLE LLC",
-      "Transaction Amount": 90403565.85,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
-      "internal_id": 129022991
     },
     {
       "Award ID": "15JPSS19F00000507",
@@ -262,16 +272,6 @@
       "internal_id": 129023207
     },
     {
-      "Award ID": "DEAC0500OR22725",
-      "Recipient Name": "UT-BATTELLE LLC",
-      "Transaction Amount": 50216142.73,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY CONTRACT",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-",
-      "internal_id": 129022991
-    },
-    {
       "Award ID": "70RDA127FR0000005",
       "Recipient Name": "SOS INTERNATIONAL LLC",
       "Transaction Amount": 50000000.0,
@@ -282,16 +282,6 @@
       "internal_id": 190417580
     },
     {
-      "Award ID": "70CDCR26FR0000107",
-      "Recipient Name": "THE GEO GROUP, INC.",
-      "Transaction Amount": 49690017.51,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "THIS TASK ORDER PROVIDES DETENTION AND TRANSPORTATION SERVICES AT THE SOUTH TEXAS ICE IMMIGRATION PROCESSING CENTER. THE PURPOSE OF THIS MODIFICATION IS TO PROVIDE FUNDING FOR THESE SERVICES.",
-      "Action Date": "2026-12-10",
-      "generated_internal_id": "CONT_AWD_70CDCR26FR0000107_7012_70CDCR20D00000012_7012",
-      "internal_id": 124701997
-    },
-    {
       "Award ID": "140PP027C0022",
       "Recipient Name": "SMITHCO CONSTRUCTION INC",
       "Transaction Amount": 49201000.0,
@@ -300,6 +290,16 @@
       "Action Date": "2026-12-11",
       "generated_internal_id": "CONT_AWD_140PP027C0022_1406_-NONE-_-NONE-",
       "internal_id": 189650007
+    },
+    {
+      "Award ID": "47QFCA24F0037",
+      "Recipient Name": "BOOZ ALLEN HAMILTON INC",
+      "Transaction Amount": 45390513.0,
+      "Awarding Agency": "General Services Administration",
+      "Transaction Description": "SERVICE SOLUTIONS FOR MODERNIZATION ANALYSIS READINESS CAPABILITY THREAT AND TRAINING SSMARTT",
+      "Action Date": "2026-12-17",
+      "generated_internal_id": "CONT_AWD_47QFCA24F0037_4732_47QFCA22D0406_4732",
+      "internal_id": 113249452
     }
   ]
 }
