@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-25T10:44:27Z",
+  "pulled": "2026-12-26T10:14:04Z",
   "results": [
     {
       "Award ID": "36C10X27N0041",
@@ -52,26 +52,6 @@
       "internal_id": 189680588
     },
     {
-      "Award ID": "DENA0003525",
-      "Recipient Name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
-      "Transaction Amount": 188357071.11,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MANAGEMENT AND OPERATION OF SANDIA NATIONAL LABORATORIES.",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DENA0003525_8900_-NONE-_-NONE-",
-      "internal_id": 129074001
-    },
-    {
-      "Award ID": "80MSFC23CA014",
-      "Recipient Name": "BLUE ORIGIN MANUFACTURING, LLC",
-      "Transaction Amount": 169851295.0,
-      "Awarding Agency": "National Aeronautics and Space Administration",
-      "Transaction Description": "RAPID DDTE AND DEMONSTRATION OF SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_80MSFC23CA014_8000_-NONE-_-NONE-",
-      "internal_id": 125354959
-    },
-    {
       "Award ID": "36C10X27N0043",
       "Recipient Name": "QTC MEDICAL SERVICES INC",
       "Transaction Amount": 147075734.98,
@@ -92,16 +72,6 @@
       "internal_id": 124561662
     },
     {
-      "Award ID": "DENA0002839",
-      "Recipient Name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
-      "Transaction Amount": 121782813.05,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "HONEYWELL - MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS - CONTRACT NO. DE-NA0002839",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DENA0002839_8900_-NONE-_-NONE-",
-      "internal_id": 129073882
-    },
-    {
       "Award ID": "15JPSS19F00000507",
       "Recipient Name": "AT&T ENTERPRISES, LLC",
       "Transaction Amount": 90020193.15,
@@ -110,26 +80,6 @@
       "Action Date": "2026-12-15",
       "generated_internal_id": "CONT_AWD_15JPSS19F00000507_1501_GS00Q17NSD3000_4732",
       "internal_id": 110394087
-    },
-    {
-      "Award ID": "7200AA23M00003",
-      "Recipient Name": "GLOBAL SOLUTIONS VENTURES, LLC",
-      "Transaction Amount": 85208726.8,
-      "Awarding Agency": "Department of State",
-      "Transaction Description": "MODIFICATION TO ADMINISTRATIVELY MOVE FUNDING FROM USAID TO STATE SYSTEMS FOR CONTINUED SUPPORT OF SERVICING AND MANAGEMENT OF USAID AWARD (19AQMM27F0008)",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_7200AA23M00003_1900_47QRAD20D1100_4732",
-      "internal_id": 190124694
-    },
-    {
-      "Award ID": "DEAC3608GO28308",
-      "Recipient Name": "ALLIANCE FOR ENERGY INNOVATION, LLC",
-      "Transaction Amount": 83979104.85,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "MODIFICATION NUMBER 1526 PROVIDES TOTAL FUNDING IN THE AMOUNT OF $83,979,104.85. THIS INCLUDES APPROPRIATED FUNDING IN THE AMOUNT OF $83,979,104.85 AND IS REPORTED IN FPDS-NG, THE REMAINING NON-APPROPRIATED FUNDING IN THE AMOUNT OF $0 IS NOT CAPTURED",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DEAC3608GO28308_8900_-NONE-_-NONE-",
-      "internal_id": 129023897
     },
     {
       "Award ID": "70FA3127F00000002",
@@ -202,16 +152,6 @@
       "internal_id": 124683352
     },
     {
-      "Award ID": "1333BJ21C00151002",
-      "Recipient Name": "REED TECHNOLOGY AND INFORMATION SERVICES LLC",
-      "Transaction Amount": 59500000.0,
-      "Awarding Agency": "Department of Commerce",
-      "Transaction Description": "PATENT DATA AND DOCUMENT MANAGEMENT (PDDM). THIS MODIFICATION IS TO INCREMENTAL FUND OY5.",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_1333BJ21C00151002_1344_-NONE-_-NONE-",
-      "internal_id": 109667468
-    },
-    {
       "Award ID": "70ZS0827F43000001",
       "Recipient Name": "GILBANE FEDERAL",
       "Transaction Amount": 58569049.0,
@@ -262,16 +202,6 @@
       "internal_id": 125657680
     },
     {
-      "Award ID": "DEAC0705ID14517",
-      "Recipient Name": "BATTELLE ENERGY ALLIANCE, LLC",
-      "Transaction Amount": 51233524.92,
-      "Awarding Agency": "Department of Energy",
-      "Transaction Description": "THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE FUNDING FOR THE MAINTENANCE AND OPERATIONS OF THE IDAHO NATIONAL LABORATORY. ALL OTHER TERMS AND CONDITIONS REMAIN IN EFFECT AND UNCHANGED.",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-",
-      "internal_id": 129023207
-    },
-    {
       "Award ID": "70RDA127FR0000005",
       "Recipient Name": "SOS INTERNATIONAL LLC",
       "Transaction Amount": 50000000.0,
@@ -282,14 +212,14 @@
       "internal_id": 190417580
     },
     {
-      "Award ID": "140PP027C0022",
-      "Recipient Name": "SMITHCO CONSTRUCTION INC",
-      "Transaction Amount": 49201000.0,
-      "Awarding Agency": "Department of the Interior",
-      "Transaction Description": "BAND 266697 - CONSTRUCTION REHABILITATE UNDERGROUND UTILITIES",
-      "Action Date": "2026-12-11",
-      "generated_internal_id": "CONT_AWD_140PP027C0022_1406_-NONE-_-NONE-",
-      "internal_id": 189650007
+      "Award ID": "80GSFC23CA028",
+      "Recipient Name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+      "Transaction Amount": 49544405.23,
+      "Awarding Agency": "National Aeronautics and Space Administration",
+      "Transaction Description": "TO PROVIDE A HIGH HERITAGE SPACECRAFT BUS AND A WIDE FIELD ULTRAVIOLET TELESCOPE TO CONDUCT A DEEP IMAGING SURVEY OF THE WHOLE SKY IN TWO BANDS OF ULTRAVIOLET LIGHT TO PROVIDE NEW INSIGHTS INTO GALAXY EVOLUTION AND THE LIFECYCLE OF STARS.",
+      "Action Date": "2026-12-24",
+      "generated_internal_id": "CONT_AWD_80GSFC23CA028_8000_-NONE-_-NONE-",
+      "internal_id": 125345114
     },
     {
       "Award ID": "47QFCA24F0037",
@@ -300,6 +230,76 @@
       "Action Date": "2026-12-17",
       "generated_internal_id": "CONT_AWD_47QFCA24F0037_4732_47QFCA22D0406_4732",
       "internal_id": 113249452
+    },
+    {
+      "Award ID": "80MSFC26C0012",
+      "Recipient Name": "UNITED LAUNCH SERVICES, LLC",
+      "Transaction Amount": 45170316.0,
+      "Awarding Agency": "National Aeronautics and Space Administration",
+      "Transaction Description": "CENTAUR UPPER STAGE FOR SPACE LAUNCH SYSTEM (SLS) TO BE PROVIDED IN SUPPORT OF THE ARTEMIS PROGRAM TO MEET NASA SLS PERFORMANCE SPECIFICATIONS AND TECHNICAL REQUIREMENTS.",
+      "Action Date": "2026-12-14",
+      "generated_internal_id": "CONT_AWD_80MSFC26C0012_8000_-NONE-_-NONE-",
+      "internal_id": 125355473
+    },
+    {
+      "Award ID": "693KA723F00002",
+      "Recipient Name": "RAYTHEON COMPANY",
+      "Transaction Amount": 40000000.0,
+      "Awarding Agency": "Department of Transportation",
+      "Transaction Description": "STARS - DELIVERY ORDER 0006 (SS4)",
+      "Action Date": "2026-12-16",
+      "generated_internal_id": "CONT_AWD_693KA723F00002_6920_693KA721D00001_6920",
+      "internal_id": 124559413
+    },
+    {
+      "Award ID": "70ZS0727FPCNI0004",
+      "Recipient Name": "THE HASKELL COMPANY",
+      "Transaction Amount": 40000000.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
+      "Action Date": "2026-12-14",
+      "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008",
+      "internal_id": 189675412
+    },
+    {
+      "Award ID": "2099AC26F00075",
+      "Recipient Name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "Transaction Amount": 38367350.99,
+      "Awarding Agency": "Department of the Treasury",
+      "Transaction Description": "TCLOUD TO7: ADDITIONAL FUNDING [0008,0020,0025]",
+      "Action Date": "2026-12-18",
+      "generated_internal_id": "CONT_AWD_2099AC26F00075_2099_2032H523A00010_2050",
+      "internal_id": 111197427
+    },
+    {
+      "Award ID": "1331L527F0028",
+      "Recipient Name": "DELOITTE CONSULTING LLP",
+      "Transaction Amount": 36797034.25,
+      "Awarding Agency": "Department of Commerce",
+      "Transaction Description": "NEW TASK ORDER  PURPOSE: DELOITTE IIJA SUPPORT SERVICES  1. TO AWARD A NEW TASK ORDER AGAINST BPA LISTED BELOW. THE 12-MONTH AWARD WILL SUPPORT THE IIJA GRANTS AWARDS PROGRAM. THE PROPOSED PERIOD OF PERFORMANCE IS 01 DECEMBER 2026 TO 30 NOVEMBER",
+      "Action Date": "2026-12-21",
+      "generated_internal_id": "CONT_AWD_1331L527F0028_1301_1331L522A13350017_1301",
+      "internal_id": 190372406
+    },
+    {
+      "Award ID": "70Z02326F93250005",
+      "Recipient Name": "BIRDON AMERICA INC",
+      "Transaction Amount": 34492250.24,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "THE PURPOSE OF THIS MODIFICATION INCORPORATE CLINS AND OBLIGATE FUNDING IN SUPPORT OF ORDERING 16 MOTOR LIFEBOATS.",
+      "Action Date": "2026-12-18",
+      "generated_internal_id": "CONT_AWD_70Z02326F93250005_7008_70Z02319DAML00300_7008",
+      "internal_id": 124784671
+    },
+    {
+      "Award ID": "75N99225F00001",
+      "Recipient Name": "STRATEGIC ANALYSIS, INC.",
+      "Transaction Amount": 32000000.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "PROFESSIONAL, TECHNICAL, AND ADMINISTRATIVE SERVICES",
+      "Action Date": "2026-12-17",
+      "generated_internal_id": "CONT_AWD_75N99225F00001_7529_75N99224D00005_7529",
+      "internal_id": 125197147
     }
   ]
 }
