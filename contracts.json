@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-29T11:15:18Z",
+  "pulled": "2026-12-30T10:53:57Z",
   "results": [
     {
       "Award ID": "36C10X27N0041",
@@ -42,16 +42,6 @@
       "internal_id": 124561959
     },
     {
-      "Award ID": "70ZS0727FPCNI0003",
-      "Recipient Name": "WHITING-TURNER CONTRACTING COMPANY, THE",
-      "Transaction Amount": 200000000.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR US COAST GUARD (USCG) CYBER CAMPUS AND FACILITY UPGRADES",
-      "Action Date": "2026-12-15",
-      "generated_internal_id": "CONT_AWD_70ZS0727FPCNI0003_7008_70Z04723DPCNI0006_7008",
-      "internal_id": 189680588
-    },
-    {
       "Award ID": "36C10X27N0043",
       "Recipient Name": "QTC MEDICAL SERVICES INC",
       "Transaction Amount": 147075734.98,
@@ -72,14 +62,14 @@
       "internal_id": 124561662
     },
     {
-      "Award ID": "15JPSS19F00000507",
-      "Recipient Name": "AT&T ENTERPRISES, LLC",
-      "Transaction Amount": 90020193.15,
-      "Awarding Agency": "Department of Justice",
-      "Transaction Description": "DOJ CONSOLIDATED ENTERPRISE INFRASTRUCTURE SOLUTIONS (JCOTS, JUTNET, DATA, VOICE, DMZ, ETC)",
-      "Action Date": "2026-12-15",
-      "generated_internal_id": "CONT_AWD_15JPSS19F00000507_1501_GS00Q17NSD3000_4732",
-      "internal_id": 110394087
+      "Award ID": "36C10D24F0021",
+      "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+      "Transaction Amount": 108254933.4,
+      "Awarding Agency": "Department of Veterans Affairs",
+      "Transaction Description": "VBA DGIB SUPPORT SERVICES PURCHASE - MODIFICATION P00015 EXERCISE OPTION PERIOD THREE",
+      "Action Date": "2026-12-28",
+      "generated_internal_id": "CONT_AWD_36C10D24F0021_3600_47QTCK18D0036_4732",
+      "internal_id": 112088937
     },
     {
       "Award ID": "70FA3127F00000002",
@@ -150,16 +140,6 @@
       "Action Date": "2026-12-16",
       "generated_internal_id": "CONT_AWD_70ZS0827F43000001_7008_70Z04723DPCNI0007_7008",
       "internal_id": 189742953
-    },
-    {
-      "Award ID": "15F06723F0000103",
-      "Recipient Name": "ACTION FACILITIES MANAGEMENT INC",
-      "Transaction Amount": 54059990.96,
-      "Awarding Agency": "Department of Justice",
-      "Transaction Description": "THE JEH FACILITY AND 43 OFFSITE FACILITIES OF THE NCRS OPERATIONS AND MAINTENANCE TO MAINTAIN FACILITY OPERATIONAL STATUS FOR MISSION SUPPORT.",
-      "Action Date": "2026-12-15",
-      "generated_internal_id": "CONT_AWD_15F06723F0000103_1549_GS06Q16BQDS102_4732",
-      "internal_id": 110346086
     },
     {
       "Award ID": "28321327FA0010017",
@@ -240,6 +220,26 @@
       "Action Date": "2026-12-21",
       "generated_internal_id": "CONT_AWD_1331L527F0028_1301_1331L522A13350017_1301",
       "internal_id": 190372406
+    },
+    {
+      "Award ID": "70CDCR26FR0000111",
+      "Recipient Name": "THE GEO GROUP, INC.",
+      "Transaction Amount": 35500000.0,
+      "Awarding Agency": "Department of Homeland Security",
+      "Transaction Description": "THIS CONTRACT PROVIDES DETENTION AND TRANSPORTATION SERVICES AT THE MONTGOMERY PROCESSING CENTER (MPC) IN HOUSTON, TX. THE PURPOSE OF THIS MODIFICATION IS TO ADD FUNDING AND COR.",
+      "Action Date": "2026-12-28",
+      "generated_internal_id": "CONT_AWD_70CDCR26FR0000111_7012_HSCEDM17D00009_7012",
+      "internal_id": 124702001
+    },
+    {
+      "Award ID": "DENA0003624",
+      "Recipient Name": "MISSION SUPPORT & TEST SERVICES LLC",
+      "Transaction Amount": 35099560.62,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "MANAGEMENT AND OPERATION OF MISSION SUPPORT AND TEST SERVICES LLC'S FOLLOW-ON CONTRACT, DE-NA0003624 FOR THE MANAGEMENT AND OPERATION OF THE NEVADA NATIONAL SECURITY SITE (NNSS)",
+      "Action Date": "2026-12-28",
+      "generated_internal_id": "CONT_AWD_DENA0003624_8900_-NONE-_-NONE-",
+      "internal_id": 129074013
     },
     {
       "Award ID": "70Z02326F93250005",
