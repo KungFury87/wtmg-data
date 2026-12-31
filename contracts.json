@@ -1,6 +1,16 @@
 {
-  "pulled": "2026-12-30T10:53:57Z",
+  "pulled": "2026-12-31T11:12:20Z",
   "results": [
+    {
+      "Award ID": "89233018CNR000004",
+      "Recipient Name": "FLUOR MARINE PROPULSION, LLC",
+      "Transaction Amount": 537730820.99,
+      "Awarding Agency": "Department of Energy",
+      "Transaction Description": "THE PURPOSE OF THIS MODIFICATION IS TO INCREASE CONTRACT FUNDING FOR 89233018CNR000004 WITH FLUOR BY $591,790,226.93 FROM $6,325,658,467.64 TO $6,917,448,694.57 FOR THE OPTION TERM. THE TOTAL AMOUNT OF THE CONTRACT FUNDING WOULD BE AN INCREASE FROM $",
+      "Action Date": "2026-12-29",
+      "generated_internal_id": "CONT_AWD_89233018CNR000004_8900_-NONE-_-NONE-",
+      "internal_id": 125569329
+    },
     {
       "Award ID": "36C10X27N0041",
       "Recipient Name": "QTC MEDICAL SERVICES INC",
@@ -132,16 +142,6 @@
       "internal_id": 125657684
     },
     {
-      "Award ID": "70ZS0827F43000001",
-      "Recipient Name": "GILBANE FEDERAL",
-      "Transaction Amount": 58569049.0,
-      "Awarding Agency": "Department of Homeland Security",
-      "Transaction Description": "DESIGN AND CONSTRUCT FACILITIES TO MOOR UP TO TWO ARCTIC SECURITY CUTTERS LOCATED ON USCG BASE KODIAK, KODIAK ISLAND, ALASKA.",
-      "Action Date": "2026-12-16",
-      "generated_internal_id": "CONT_AWD_70ZS0827F43000001_7008_70Z04723DPCNI0007_7008",
-      "internal_id": 189742953
-    },
-    {
       "Award ID": "28321327FA0010017",
       "Recipient Name": "DELL MARKETING L.P.",
       "Transaction Amount": 52111811.13,
@@ -182,6 +182,16 @@
       "internal_id": 125345114
     },
     {
+      "Award ID": "HHSM500T0001",
+      "Recipient Name": "QLARANT INTEGRITY SOLUTIONS LLC",
+      "Transaction Amount": 46935872.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "UNIFIED PROGRAM INTEGRITY CONTRACT (UPIC) WESTERN JURISDICTION TASK ORDER",
+      "Action Date": "2026-12-29",
+      "generated_internal_id": "CONT_AWD_HHSM500T0001_7530_HHSM500201600080I_7530",
+      "internal_id": 140472310
+    },
+    {
       "Award ID": "47QFCA24F0037",
       "Recipient Name": "BOOZ ALLEN HAMILTON INC",
       "Transaction Amount": 45390513.0,
@@ -190,16 +200,6 @@
       "Action Date": "2026-12-17",
       "generated_internal_id": "CONT_AWD_47QFCA24F0037_4732_47QFCA22D0406_4732",
       "internal_id": 113249452
-    },
-    {
-      "Award ID": "693KA723F00002",
-      "Recipient Name": "RAYTHEON COMPANY",
-      "Transaction Amount": 40000000.0,
-      "Awarding Agency": "Department of Transportation",
-      "Transaction Description": "STARS - DELIVERY ORDER 0006 (SS4)",
-      "Action Date": "2026-12-16",
-      "generated_internal_id": "CONT_AWD_693KA723F00002_6920_693KA721D00001_6920",
-      "internal_id": 124559413
     },
     {
       "Award ID": "2099AC26F00075",
@@ -262,6 +262,16 @@
       "internal_id": 125197147
     },
     {
+      "Award ID": "75R60219C00001",
+      "Recipient Name": "UNITED NETWORK FOR ORGAN SHARING",
+      "Transaction Amount": 31157071.0,
+      "Awarding Agency": "Department of Health and Human Services",
+      "Transaction Description": "ORGAN PROCUREMENT AND TRANSPLANTATION NETWORK HSB115 C 6253/7012",
+      "Action Date": "2026-12-29",
+      "generated_internal_id": "CONT_AWD_75R60219C00001_7526_-NONE-_-NONE-",
+      "internal_id": 125205183
+    },
+    {
       "Award ID": "36C77627C0025",
       "Recipient Name": "RWH CAPITAL LLC",
       "Transaction Amount": 29800777.0,
@@ -290,16 +300,6 @@
       "Action Date": "2026-12-22",
       "generated_internal_id": "CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001",
       "internal_id": 190417607
-    },
-    {
-      "Award ID": "EDFSA15O0090",
-      "Recipient Name": "PERATON ENTERPRISE SOLUTIONS LLC",
-      "Transaction Amount": 28700063.96,
-      "Awarding Agency": "Department of Education",
-      "Transaction Description": "NEXT GENERATION DATA CENTER. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE INCREMENTAL O&M FUNDING AND MEMORIALIZE TECHNICAL DIRECTIONS.",
-      "Action Date": "2026-12-18",
-      "generated_internal_id": "CONT_AWD_EDFSA15O0090_9100_HHSN316201200026W_7529",
-      "internal_id": 130902304
     }
   ]
 }
