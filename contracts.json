@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-31T11:12:20Z",
+  "pulled": "2027-01-01T11:19:36Z",
   "results": [
     {
       "Award ID": "89233018CNR000004",
@@ -192,16 +192,6 @@
       "internal_id": 140472310
     },
     {
-      "Award ID": "47QFCA24F0037",
-      "Recipient Name": "BOOZ ALLEN HAMILTON INC",
-      "Transaction Amount": 45390513.0,
-      "Awarding Agency": "General Services Administration",
-      "Transaction Description": "SERVICE SOLUTIONS FOR MODERNIZATION ANALYSIS READINESS CAPABILITY THREAT AND TRAINING SSMARTT",
-      "Action Date": "2026-12-17",
-      "generated_internal_id": "CONT_AWD_47QFCA24F0037_4732_47QFCA22D0406_4732",
-      "internal_id": 113249452
-    },
-    {
       "Award ID": "2099AC26F00075",
       "Recipient Name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
       "Transaction Amount": 38367350.99,
@@ -220,6 +210,16 @@
       "Action Date": "2026-12-21",
       "generated_internal_id": "CONT_AWD_1331L527F0028_1301_1331L522A13350017_1301",
       "internal_id": 190372406
+    },
+    {
+      "Award ID": "SS001730048",
+      "Recipient Name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+      "Transaction Amount": 36028357.35,
+      "Awarding Agency": "Social Security Administration",
+      "Transaction Description": "IBM ELA SOFTWARE AND MAINTENANCE - EXERCISE OPTION PERIOD X, MODIFY OPTION PERIOD XI, ADD OPTION PERIODS XII, XIII, AND XIV, INCORPORATE ESSO AMENDMENT 12, SCHEDULE B.6 S&S NTE, SCHEDULE G ACP CATALOG, AND CBA ALLOTMENT.",
+      "Action Date": "2026-12-30",
+      "generated_internal_id": "CONT_AWD_SS001730048_2800_GS35F110DA_4732",
+      "internal_id": 180832962
     },
     {
       "Award ID": "70CDCR26FR0000111",
@@ -252,16 +252,6 @@
       "internal_id": 124784671
     },
     {
-      "Award ID": "75N99225F00001",
-      "Recipient Name": "STRATEGIC ANALYSIS, INC.",
-      "Transaction Amount": 32000000.0,
-      "Awarding Agency": "Department of Health and Human Services",
-      "Transaction Description": "PROFESSIONAL, TECHNICAL, AND ADMINISTRATIVE SERVICES",
-      "Action Date": "2026-12-17",
-      "generated_internal_id": "CONT_AWD_75N99225F00001_7529_75N99224D00005_7529",
-      "internal_id": 125197147
-    },
-    {
       "Award ID": "75R60219C00001",
       "Recipient Name": "UNITED NETWORK FOR ORGAN SHARING",
       "Transaction Amount": 31157071.0,
@@ -270,16 +260,6 @@
       "Action Date": "2026-12-29",
       "generated_internal_id": "CONT_AWD_75R60219C00001_7526_-NONE-_-NONE-",
       "internal_id": 125205183
-    },
-    {
-      "Award ID": "36C77627C0025",
-      "Recipient Name": "RWH CAPITAL LLC",
-      "Transaction Amount": 29800777.0,
-      "Awarding Agency": "Department of Veterans Affairs",
-      "Transaction Description": "CONTRACTOR TO PROVIDE ALL TOOLS, EQUIPMENT, MATERIALS, LABOR, SUPERVISION, PERSONNEL, AND DO ALL THINGS NECESSARY THAT WILL RESULT IN THE COMPLETION OF EHRM INFRASTRUCTURE UPGRADES CONSTRUCTION PROJECT, IN ACCORDANCE WITH SPECIFICATIONS AND DRAWINGS.",
-      "Action Date": "2026-12-17",
-      "generated_internal_id": "CONT_AWD_36C77627C0025_3600_-NONE-_-NONE-",
-      "internal_id": 190037992
     },
     {
       "Award ID": "NNM16AA02C",
@@ -300,6 +280,26 @@
       "Action Date": "2026-12-22",
       "generated_internal_id": "CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001",
       "internal_id": 190417607
+    },
+    {
+      "Award ID": "EDFSA15O0090",
+      "Recipient Name": "PERATON ENTERPRISE SOLUTIONS LLC",
+      "Transaction Amount": 28700063.96,
+      "Awarding Agency": "Department of Education",
+      "Transaction Description": "NEXT GENERATION DATA CENTER. THE PURPOSE OF THIS MODIFICATION IS TO OBLIGATE INCREMENTAL O&M FUNDING AND MEMORIALIZE TECHNICAL DIRECTIONS.",
+      "Action Date": "2026-12-18",
+      "generated_internal_id": "CONT_AWD_EDFSA15O0090_9100_HHSN316201200026W_7529",
+      "internal_id": 130902304
+    },
+    {
+      "Award ID": "2031JG27F56102",
+      "Recipient Name": "STONEX FINANCIAL LTD",
+      "Transaction Amount": 28689207.62,
+      "Awarding Agency": "Department of the Treasury",
+      "Transaction Description": "SILVER RAW MATERIAL MINT MAC SILVER BULLION",
+      "Action Date": "2026-12-29",
+      "generated_internal_id": "CONT_AWD_2031JG27F56102_2044_2031JG21D00023_2044",
+      "internal_id": 190542063
     }
   ]
 }
